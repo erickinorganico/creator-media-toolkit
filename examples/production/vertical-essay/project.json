@@ -1,0 +1,22 @@
+{
+  "format": "essay",
+  "title": "The empty curb",
+  "beats": [
+    [
+      "What should this curb do?",
+      "One curb. Three jobs."
+    ],
+    [
+      "A parking space stores one car.",
+      "Use A: parking"
+    ],
+    [
+      "A loading zone serves different arrivals.",
+      "Use B: timed loading"
+    ],
+    [
+      "The same space can do both at different times.",
+      "Design the schedule, not just the space."
+    ]
+  ]
+}

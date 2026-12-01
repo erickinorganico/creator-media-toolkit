@@ -6,6 +6,17 @@ Build a new format or adapt an existing one to your own topics, characters, asse
 
 [Choose a production route](#choose-a-production-route) · [Browse the skills](catalog/SKILLS.md) · [Set up tools](#install-only-what-you-need) · [License](#license)
 
+## Render a complete example
+
+Start with the [four runnable examples](examples/production/README.md). Each includes an English script, a timed storyboard, editable source, captions, generated audio cues, rendering instructions, and a step-by-step adaptation.
+
+| Format | Runnable project |
+| --- | --- |
+| Visual essay | [The Empty Curb](examples/production/vertical-essay/README.md) |
+| 3D brickfilm | [The Missing Bridge](examples/production/brickfilm/README.md) |
+| What-if story | [What If Clocks Stopped?](examples/production/what-if/README.md) |
+| Educational cartoon | [A Ramp for the Rover](examples/production/educational-cartoon/README.md) |
+
 ## Choose a production route
 
 | Make this | What you can build | Start with these skills |

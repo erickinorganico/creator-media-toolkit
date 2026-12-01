@@ -1,0 +1,22 @@
+{
+  "format": "what-if",
+  "title": "What if clocks stopped?",
+  "beats": [
+    [
+      "Imagine every wall clock stops at noon.",
+      "Premise: wall clocks stop."
+    ],
+    [
+      "Two neighbors agree to meet when their shadows are shortest.",
+      "A new cue: the shortest shadow."
+    ],
+    [
+      "Clouds hide the shadows just before the meeting.",
+      "Complication: the cue disappears."
+    ],
+    [
+      "They switch to a shared bell and meet on the next ring.",
+      "Payoff: agree on a signal."
+    ]
+  ]
+}

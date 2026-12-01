@@ -1,0 +1,22 @@
+{
+  "format": "brickfilm",
+  "title": "The missing bridge",
+  "beats": [
+    [
+      "A courier needs to cross a gap.",
+      "Goal: deliver the parcel."
+    ],
+    [
+      "The courier stops at the edge.",
+      "Obstacle: a missing bridge."
+    ],
+    [
+      "A long plate slides into place.",
+      "Change: a bridge arrives."
+    ],
+    [
+      "The courier takes the parcel across.",
+      "Payoff: delivery complete."
+    ]
+  ]
+}

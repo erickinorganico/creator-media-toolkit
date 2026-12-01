@@ -11,7 +11,7 @@ In-house skills: **126** (folder `skills/`). Upstream skills are linked by `scri
 | Skill | Use it when |
 |---|---|
 | [`character-3d-animation`](../skills/character-3d-animation/SKILL.md) | Start from cleared concept art or recorded reference and define turnaround, rig, expression, and export needs. |
-| [`lego-3d-animation`](../skills/lego-3d-animation/SKILL.md) | Import licensed parts and preserve accurate stud spacing through consistent scene units. |
+| [`lego-3d-animation`](../skills/lego-3d-animation/SKILL.md) | Produce an original 3D brickfilm in Blender from scene blocking to finished image sequences. Use for brick-built sets, figure rigs, miniature camera coverage, contact… |
 | [`lego-asset-library`](../skills/lego-asset-library/SKILL.md) | Index models, rigs, animations, and sets by source, rights, scale, pose, and required dependencies. |
 | [`lego-brickfilm-humor`](../skills/lego-brickfilm-humor/SKILL.md) | Build a gag around limitations of brick geometry, rigid joints, or pieces visibly rearranging. |
 | [`lego-cinematic-camera`](../skills/lego-cinematic-camera/SKILL.md) | Plan readable camera movement for miniature brick animation in Blender. |
@@ -49,7 +49,7 @@ In-house skills: **126** (folder `skills/`). Upstream skills are linked by `scri
 | Skill | Use it when |
 |---|---|
 | [`animated-episode-story-development`](../skills/animated-episode-story-development/SKILL.md) | Define the intended audience and establish character roles, world rules, and the core conflict in a one-page brief. |
-| [`character-led-science-script`](../skills/character-led-science-script/SKILL.md) | Build the story around a character's visible desire, a choice, and a consequence caused by the science. |
+| [`character-led-science-script`](../skills/character-led-science-script/SKILL.md) | Write an educational cartoon around a character's goal, failed attempt, scientific test, and visible result. Use for short science stories, recurring characters, and… |
 | [`edu-animation-script`](../skills/edu-animation-script/SKILL.md) | Write educational animation around a decision and visible consequence. |
 | [`edu-asset-design`](../skills/edu-asset-design/SKILL.md) | Define what the asset must teach, which poses or states it needs, and how large it appears on-screen. |
 | [`edu-episode-direct`](../skills/edu-episode-direct/SKILL.md) | Translate the script into shot sizes, character intentions, blocking, and triggers for changes in expression. |
@@ -150,7 +150,7 @@ In-house skills: **126** (folder `skills/`). Upstream skills are linked by `scri
 | [`two-character-comedy-scripts`](../skills/two-character-comedy-scripts/SKILL.md) | Define two original personalities with clashing goals, speech rhythms, and methods. |
 | [`video-hook`](../skills/video-hook/SKILL.md) | Write, cut, or diagnose the opening of a creator video. Use for short-form scroll stops, long-form cold opens, hook variants, opening visuals, and checking whether a… |
 | [`video-titles`](../skills/video-titles/SKILL.md) | Generate and evaluate title and thumbnail pairs for creator videos. Use for packaging, testing distinct angles, and checking that the video fulfills the promise. |
-| [`what-if-script`](../skills/what-if-script/SKILL.md) | Write a speculative video with a clear premise, documented context, and a grounded payoff. |
+| [`what-if-script`](../skills/what-if-script/SKILL.md) | Write a counterfactual video, speculative history, or character-driven what-if story. Use to define a changed condition, ground its consequences in evidence, build… |
 | [`what-if-video-titles`](../skills/what-if-video-titles/SKILL.md) | Phrase the premise as one understandable change and pair it with a concrete stake. |
 
 ### Production system, strategy and publishing
@@ -179,7 +179,7 @@ In-house skills: **126** (folder `skills/`). Upstream skills are linked by `scri
 | [`epic-vertical-essay`](../skills/epic-vertical-essay/SKILL.md) | Build a short argument as alternating narration, iconic image, and breathing room. |
 | [`fitness-video-studio`](../skills/fitness-video-studio/SKILL.md) | Choose one exercise, habit, or audience question and define the exact takeaway. |
 | [`mechanical-melodrama-script`](../skills/mechanical-melodrama-script/SKILL.md) | Make a device or system the center of a personal dilemma with two conflicting intentions. |
-| [`vertical-documentary-essay`](../skills/vertical-documentary-essay/SKILL.md) | Build a sourced thesis and assign each line a visual job such as evidence, context, comparison, or pause. |
+| [`vertical-documentary-essay`](../skills/vertical-documentary-essay/SKILL.md) | Build a 9:16 documentary essay around timed narration, sourced evidence, archival montage, animated documents, typography, and a voice-led sound mix. Use for opinion… |
 | [`web-motion-design`](../skills/web-motion-design/SKILL.md) | Design motion for creator sites with interaction intent, performance, keyboard support, and reduced-motion states. Use for transitions and storytelling on the web. |
 
 ## Upstream sources

@@ -1,0 +1,22 @@
+{
+  "format": "cartoon",
+  "title": "A ramp for the rover",
+  "beats": [
+    [
+      "Pip wants to roll a toy rover onto a platform.",
+      "Goal: reach the platform."
+    ],
+    [
+      "The tall step stops the wheels.",
+      "Attempt: push straight ahead."
+    ],
+    [
+      "A ramp spreads the climb over a longer distance.",
+      "Try a longer, gentler path."
+    ],
+    [
+      "The rover reaches the same height along the ramp.",
+      "Same height, longer path."
+    ]
+  ]
+}
