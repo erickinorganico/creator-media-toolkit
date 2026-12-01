@@ -64,3 +64,5 @@ Use `--no-fetch` to link locally available skills only, omit `--only` for the co
 The skills, templates, examples, and scripts authored for Creator Media Toolkit are available under the [MIT License](LICENSE). You can use, adapt, and share them, including in commercial projects, subject to the license terms.
 
 Each Git submodule in `vendor/` retains its own upstream license and terms. Check the license in each upstream repository before using or redistributing its code or assets. The license notes in the [source manifest](manifest/sources.yaml) help you find the relevant terms. Media you bring into a project follows its own rights and attribution requirements.
+
+The files named `production-excerpt.mp4` and `production-frames.jpg` are showcase media. The MIT grant for the toolkit does not extend to those files. The runnable examples and their original generated media remain covered by the toolkit license.

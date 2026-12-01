@@ -4,6 +4,12 @@
 
 [Watch or download the 20-second MP4 with sound](example.mp4).
 
+### Production excerpt
+
+![Frames from an existing educational cartoon](production-frames.jpg)
+
+[Watch the eight-second excerpt](production-excerpt.mp4). The characters react to an unexpected change in the weather, then the edit cuts to a diagram of two air masses. Use that reaction-to-diagram handoff in your own episode: pose the question with the characters, then switch to the clearest visual explanation. The excerpt preserves the original picture edit and Spanish on-screen captions. Audio is omitted.
+
 **Brief.** Pip needs to move a toy rover onto a platform. Compare a vertical step with a sloped route to the same height. Keep the same platform in every shot so the path is the variable.
 
 | Time | Story function | Teaching action |

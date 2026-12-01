@@ -2,6 +2,8 @@
 
 Each example is a complete 20-second starter with four timed beats, an editable script, generated picture and sound, and caption delivery. The brickfilm generates a native Blender scene. The three vertical examples use Pillow for frame generation. All four use original geometric assets and synthesized cue sounds. The default exports have on-screen English text, a caption file, and a cue track. Supply a timed voice recording if you want spoken narration.
 
+The [brickfilm](brickfilm/README.md#production-excerpt) and [educational cartoon](educational-cartoon/README.md#production-excerpt) also include excerpts from existing productions so you can compare the starter technique with a finished edit.
+
 | Example | Animated preview | Full video |
 | --- | --- | --- |
 | [The Empty Curb](vertical-essay/README.md) | [![Editorial comparison](vertical-essay/preview.gif)](vertical-essay/README.md) | [MP4](vertical-essay/example.mp4) |

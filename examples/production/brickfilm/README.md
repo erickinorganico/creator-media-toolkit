@@ -4,6 +4,12 @@
 
 [Watch or download the 20-second MP4 with sound](example.mp4).
 
+### Production excerpt
+
+![Frames from an existing brickfilm](production-frames.jpg)
+
+[Watch the six-second excerpt](production-excerpt.mp4). Observe how the wide shot holds the assembly in view, then cuts closer once the completed figure becomes the subject. Use that change in shot scale to introduce the payoff in your own cut. This excerpt preserves the original picture edit and omits audio.
+
 **Brief.** An original brick-built courier comes to a gap, waits as a bridge slides into place, then crosses. The set, bridge, and character are constructed in code from boxes and cylinders.
 
 | Time | Frames | Camera and action |
