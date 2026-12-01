@@ -1,6 +1,6 @@
 ---
 name: content-factory
-description: "Define how an idea becomes a brief, script, production job, approved export, and scheduled post."
+description: "Organize repeatable creator production across briefs, scripts, editing, approvals, and scheduling. Use when planning a series, onboarding collaborators, or fixing recurring bottlenecks."
 ---
 
 # Repeatable content production

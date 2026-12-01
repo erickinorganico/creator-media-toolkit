@@ -1,6 +1,6 @@
 ---
 name: content-motion-studio
-description: "Plan and deliver a repeatable video production workflow."
+description: "Run a versioned motion-video production from brief and storyboard to asset list, review renders, and handoff. Use for recurring formats or renderer-based workflows."
 ---
 
 # Content motion studio

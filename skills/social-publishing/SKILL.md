@@ -1,6 +1,6 @@
 ---
 name: social-publishing
-description: "Confirm the approved asset, caption, destination account, timezone, and publication slot."
+description: "Prepare and verify creator video publishing or scheduling. Use for account, asset, and timezone checks, duplicate prevention, and reconciling a post after submission."
 ---
 
 # Social publishing and scheduling

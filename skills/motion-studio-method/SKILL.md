@@ -1,6 +1,6 @@
 ---
 name: motion-studio-method
-description: "Develop and review motion projects from brief to final render."
+description: "Develop the look and motion language of an explainer, title sequence, or promo through style frames, an animatic, critique, and production-ready revisions."
 ---
 
 # Motion studio method

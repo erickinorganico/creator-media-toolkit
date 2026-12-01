@@ -1,6 +1,6 @@
 ---
 name: voiceover-pronunciation-qa
-description: "Mark proper names, acronyms, numerals, and borrowed words in a separate pronunciation sheet."
+description: "Review narration pronunciation, timing, and clean edits. Use for names, numbers, acronyms, speech synthesis, and checking a replacement take against picture."
 ---
 
 # Voiceover pronunciation QA

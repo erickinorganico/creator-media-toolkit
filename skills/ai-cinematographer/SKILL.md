@@ -1,6 +1,6 @@
 ---
 name: ai-cinematographer
-description: "Break the storyboard into individual shots and identify subject, change, framing, lens feel, camera movement, light, and duration."
+description: "Direct individual AI-generated video shots from a storyboard. Use to specify framing, action, camera, lighting, and duration, then review temporal consistency before reuse."
 ---
 
 # AI cinematography

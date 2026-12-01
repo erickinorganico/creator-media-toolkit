@@ -1,6 +1,6 @@
 ---
 name: studio-resources
-description: "Start from the medium, time budget, local hardware, and requested output."
+description: "Choose a renderer, editor, or reusable production resource from the toolkit. Use when comparing workflows against format, hardware, time, and reproducibility needs."
 ---
 
 # Choose studio resources

@@ -1,6 +1,6 @@
 ---
 name: ai-tool-demo-script
-description: "Choose one real task and run it yourself before writing any claim."
+description: "Write a hands-on AI tool demo around one verified action and a visible outcome. Use for tutorials, short reviews, and screen-recorded demonstrations."
 ---
 
 # AI tool demo scripts

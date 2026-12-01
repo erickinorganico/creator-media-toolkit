@@ -1,6 +1,6 @@
 ---
 name: real-footage-sourcing
-description: "Convert the script to a list of specific visible actions and copy the target shot lengths."
+description: "Find and prepare real footage for an authored video or coded composition. Use for shot-specific archive searches, usage-rights checks, trims, and asset handoff."
 ---
 
 # Footage sourcing for code-built videos

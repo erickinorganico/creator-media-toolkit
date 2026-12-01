@@ -1,6 +1,6 @@
 ---
 name: creator-script-writing
-description: "Write the single audience takeaway, verified evidence, and a premise that can be shown."
+description: "Write a spoken script for a creator video. Use to turn audience intent and source material into an opening promise, picture beats, escalation, and a demonstrable payoff."
 ---
 
 # Creator video script writing

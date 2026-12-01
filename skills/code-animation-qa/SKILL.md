@@ -1,6 +1,6 @@
 ---
 name: code-animation-qa
-description: "Check a code-rendered animation frame by frame before handoff."
+description: "Inspect code-rendered video for motion, framing, typography, and compositing defects. Use for contact sheets, frame strips, or preview-to-export comparisons."
 ---
 
 # Code animation qa

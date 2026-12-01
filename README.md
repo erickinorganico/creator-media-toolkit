@@ -28,7 +28,9 @@ The guides and templates require no setup. The optional short-form research scri
 
 Browse the [skill catalog](catalog/SKILLS.md) or start with the [media kit router](skills/media-kit-router/SKILL.md). The `skills/` directory contains creator-facing instructions for writing, editing, animation, audio, and review.
 
-The catalog covers 124 skills, including editorial and educational formats, research and publishing, animation pipelines, voice production, and visual quality checks. Follow the links in a skill for any tools or supporting material it uses.
+The catalog covers 126 skills, including editorial and educational formats, research and publishing, animation pipelines, voice production, and visual quality checks. Follow the links in a skill for any tools or supporting material it uses.
+
+For editing recorded footage, start with [professional video editing](skills/professional-video-editing/SKILL.md). For high-energy shorts and retention edits, use [fast-paced retention editing](skills/fast-paced-retention-editing/SKILL.md), the [cut selection guide](skills/intent-driven-cuts/SKILL.md), and the [worked edit](examples/retention-edit.md). The upstream [video editor skills](vendor/video-editor-skills), [editing kit](vendor/herk-edit-kit), and [FFmpeg skill](vendor/ffmpeg-skill) provide additional tool-specific instructions.
 
 Clone the repo and link the bundled skills plus the core and recommended upstream skills with Git and Python 3.10+:
 

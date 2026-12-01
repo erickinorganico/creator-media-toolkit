@@ -1,6 +1,6 @@
 ---
 name: motion-library
-description: "Index techniques by transition, typography, camera, composition, or effect and note engine requirements."
+description: "Organize reusable typography, transitions, camera moves, and effects. Use to find an applicable reference, document its dependencies, or validate a technique before reuse."
 ---
 
 # Creator motion references

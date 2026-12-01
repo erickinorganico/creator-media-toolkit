@@ -1,6 +1,6 @@
 ---
 name: lego-cinematic-finishing
-description: "Conform image sequences to the shot list, then establish contrast, focus, and audio perspective shot by shot."
+description: "Finish a brickfilm picture edit with color, type, captions, and a dialogue-led sound mix. Use to review miniature highlights, cadence, graphics, and export quality."
 ---
 
 # Brickfilm cinematic finishing

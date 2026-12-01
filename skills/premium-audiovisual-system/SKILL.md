@@ -1,6 +1,6 @@
 ---
 name: premium-audiovisual-system
-description: "Define a restrained palette, type hierarchy, grid, transition family, and audio roles from the creator's existing materials."
+description: "Create a consistent type, layout, color, transition, and sound system for a video series. Use when building reusable graphics or auditing consistency across cuts."
 ---
 
 # Consistent visual and sound systems

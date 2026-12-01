@@ -1,6 +1,6 @@
 ---
 name: technical-video-production
-description: "Gather a reproducible demo, verified claims, source links, and a clear audience outcome."
+description: "Produce a technical tutorial or demo around a reproducible result. Use for demo capture, evidence checks, technical script review, and reproducibility notes."
 ---
 
 # Technical video production

@@ -1,6 +1,6 @@
 ---
 name: video-titles
-description: "Generate title and thumbnail pairs that accurately promise the video’s payoff."
+description: "Generate and evaluate title and thumbnail pairs for creator videos. Use for packaging, testing distinct angles, and checking that the video fulfills the promise."
 ---
 
 # Video titles

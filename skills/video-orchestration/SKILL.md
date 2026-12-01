@@ -1,6 +1,6 @@
 ---
 name: video-orchestration
-description: "Split the video job into defined work packages with owners, inputs, versions, deliverables, and acceptance checks."
+description: "Coordinate a multi-stage video project across writing, assets, editing, rendering, review, and delivery. Use for work packages and versioned handoffs."
 ---
 
 # Video production orchestration

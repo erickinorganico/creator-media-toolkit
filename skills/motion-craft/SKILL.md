@@ -1,6 +1,6 @@
 ---
 name: motion-craft
-description: "Identify the intent of the beat and shortlist techniques by legibility, asset needs, and render cost."
+description: "Select a motion technique by the purpose of the beat. Use to compare transitions, reveals, sound cues, animation approaches, and their production costs before prototyping."
 ---
 
 # Select motion techniques

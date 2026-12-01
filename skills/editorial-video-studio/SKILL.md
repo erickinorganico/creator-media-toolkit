@@ -1,6 +1,6 @@
 ---
 name: editorial-video-studio
-description: "Find the current script, brief, edit, and approved visual direction before starting a new version."
+description: "Turn an editorial argument, essay, or documentary brief into a video with shot planning, sourced imagery, graphics, narration, and review."
 ---
 
 # Editorial video studio

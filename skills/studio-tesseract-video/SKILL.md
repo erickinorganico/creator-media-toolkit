@@ -1,6 +1,6 @@
 ---
 name: studio-tesseract-video
-description: "Inspect the installed CLI and approved project settings before selecting a rendering backend."
+description: "Export a Tesseract timeline and verify render settings, streams, sync, and frame boundaries. Use for previews, render backend selection, or final export checks."
 ---
 
 # Tesseract video export

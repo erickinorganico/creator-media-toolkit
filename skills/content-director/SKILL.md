@@ -1,6 +1,6 @@
 ---
 name: content-director
-description: "Read the current creator brief, audience, source material, format, and delivery deadline."
+description: "Turn a creator brief into an executable content assignment. Use for editorial direction, campaign handoffs, success criteria, and reviewing scripts or delivered assets."
 ---
 
 # Content direction

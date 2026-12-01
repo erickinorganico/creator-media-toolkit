@@ -1,6 +1,6 @@
 ---
 name: organic-growth
-description: "Document audience, offer, channels, production capacity, and analytics baseline."
+description: "Design measurable organic content experiments for creators. Use to establish a baseline, choose a variable, evaluate comparable posts, and plan the next iteration."
 ---
 
 # Organic creator growth

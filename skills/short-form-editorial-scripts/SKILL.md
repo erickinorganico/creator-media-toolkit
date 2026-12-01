@@ -1,6 +1,6 @@
 ---
 name: short-form-editorial-scripts
-description: "Choose one angle and one piece of verifiable evidence the audience can understand quickly."
+description: "Write a timed short-form script with one editorial angle, verifiable evidence, and a clear visual payoff. Use for Reels, Shorts, and video essays."
 ---
 
 # Short-form editorial scripts

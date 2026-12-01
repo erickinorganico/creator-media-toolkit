@@ -1,6 +1,6 @@
 ---
 name: literal-match-cut
-description: "Build a match cut using a repeated motif aligned across shots."
+description: "Build graphic match cuts from repeated objects or motifs. Use to align the subject between shots, time a rapid sequence, and spot drift on a frame strip."
 ---
 
 # Literal match cut

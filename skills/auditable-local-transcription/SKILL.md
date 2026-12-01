@@ -1,6 +1,6 @@
 ---
 name: auditable-local-transcription
-description: "Extract a clean mono WAV with FFmpeg and record the source filename and duration."
+description: "Transcribe recordings locally with word or segment timestamps and an audit trail. Use for dialogue logging, caption preparation, and verification of low-confidence passages."
 ---
 
 # Auditable local transcription
