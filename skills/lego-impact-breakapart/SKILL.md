@@ -1,80 +1,107 @@
 ---
 name: lego-impact-breakapart
-description: Use this in 3D LEGO animation (Blender) when something hits a minifig or model and it breaks apart into pieces that fly, fall and bounce, or when a thrown piece has to pass through a table, floor or character without clipping.
+description: "Animate 'something hits it and it falls apart' for brick-built figures and models in Blender: a visible cause, a projectile on a measured arc, a surprise pose before the hit, a burst into loose pieces that fly to their own floor cells, bounce twice and rest flat, all on twos with nothing passing through the floor, table or each other. Includes a tested break-apart module that emits sound events. Also covers slow motion and framing. Use for impacts, explosions of bricks and thrown pieces."
 ---
 
-# LEGO break-apart on impact
+# Break-apart on impact
 
-Recipe for "something hits it and it falls apart" LEGO style, on twos, with nothing passing through anything. Code in `pi_lib.py`: `_vuelo_pieza()` and `_desarma()`; full example in `pi_politica_domino` (vertical variants). For lighting use `lego-cinematic-look`; for holding objects, `lego-grip-contact`.
+A recipe for the brick version of a hit: the figure does not get hurt, it comes apart, and the pieces behave like plastic on a table. Everything is on twos and nothing passes through anything.
 
-## Idea
+## When to use / when not
 
-1. **Visible cause**: whatever launches the projectile really touches it (the last domino leans on the table edge and reaches the cup).
-2. **Projectile in a clean arc**: it goes up, spins one turn and stops on the target's surface, not at its center.
-3. **Surprise**: the minifig changes pose 3 animation frames (6 timeline frames) before the hit.
-4. **Break-apart**: on the impact frame the minifig stops rendering and a loose copy of each piece appears in the same place; each copy flies to its own floor cell, bounces twice and ends up lying flat.
-5. **Sound**: every event is stored in `MAN['eventos']` (`golpe` (hit), `desarme` (break-apart), `click` per piece when it touches the floor and on the bounce) and the key frames in `MAN['desarme']`. In the edit: a dull thud + a rain of LEGO clicks at impact and soft clicks as they land.
+- Use when a thrown object, a falling domino, a stamp or a collision hits a figure or a model and it should burst into pieces, or when a flying piece must land on a table, floor or character without clipping.
+- Not for the humour structure around it ([lego-brickfilm-humor](../lego-brickfilm-humor/SKILL.md)), nor for holding things ([lego-grip-contact](../lego-grip-contact/SKILL.md)). Light and bokeh: [lego-cinematic-look](../lego-cinematic-look/SKILL.md). Camera: [lego-cinematic-camera](../lego-cinematic-camera/SKILL.md).
+
+## Inputs and tools
+
+- A figure or model built from separate mesh objects under one root, posed and keyed up to the impact; a floor height; the projectile with its start frame.
+- [break_apart.py](../../tools/brickfilm-kit/break_apart.py): bursts the pieces (loose copies, hidden originals, grid cells, parabola, two bounces, rest flat on the measured floor, sound events). [intersection_qa.py](../../tools/brickfilm-kit/intersection_qa.py) to catch clipping afterwards; [frames_to_cues.py](../../tools/brickfilm-kit/frames_to_cues.py) and [mix_cues.py](../../tools/brickfilm-kit/mix_cues.py) for the sound.
+
+## The idea in five steps
+
+1. **Visible cause:** whatever launches the projectile really touches it (the last domino leans on the table edge and reaches the cup). No invisible forces.
+2. **Projectile on a clean arc:** it rises, spins one turn and stops on the surface of the target, not at its centre. The stop point is about 11 mm from the centre of a head (head and hair radius plus the cup radius) and 2 mm above its centre.
+3. **Surprise:** the figure changes pose 3 animation frames (6 timeline frames) before the hit. Use arms at -75 degrees (hands forward and under the trajectory); with the arms up they sit exactly where the projectile arrives.
+4. **Break-apart:** on the impact frame the figure stops rendering and a loose copy of every piece appears where it was; each copy flies to its own floor cell, bounces twice (4 mm and 1.2 mm) and ends lying flat.
+5. **Sound:** every event is stored: `hit`, `break`, a `click` for each piece when it touches the floor and a softer one on the bounce. In the edit: one dull thud, a rain of clicks at impact, soft clicks as they land.
 
 ## Rules
 
-- **Everything on odd frames.** Rendering on twos outputs only odd frames; a key on an even frame shows up one frame late.
-- **Measure, do not assume.** Each flight pose is applied, measured with `world_bbox` and, if the lowest point ends up below the floor, the piece is raised. The origin of an LDraw piece is not at its center.
-- **Floor = top of the studs**, not the plate: `8 * SC + 0.0017` over a base of plates.
-- **Rest lying flat.** The final rotation is ±90° about a horizontal axis plus full turns and a free spin in Z; a piece standing on its edge looks fake.
-- **One cell per piece.** An 18 mm grid in X and 16 mm in Y with ±1 mm of randomness (4 x 3 cells plus 2 behind where the minifig was, for 10 pieces and the projectile). With 13 x 14 mm the pieces overlapped. The cell is reached with the center of the piece's box, not its origin.
-- **Cells go inside the frame and inside the base.** Compute the visible width at the depth of the cell closest to the camera (half width = distance × 10.125 / focal) and leave a 10 mm margin for the piece's length.
-- **The projectile stops 11 mm from the center of the head** (radius of head and hair plus radius of the cup) and 2 mm above its center.
-- **A surprise pose that does not get in the way**: arms at −75° (hands forward, below the trajectory). With the arms up, the arm sits right where the projectile hits.
-- **Only for the cameras that asked for it**: behind `_vert()` if the horizontal ones are already delivered.
+- **Everything on odd frames.** Rendering on twos outputs only odd frames; a key on an even frame appears one frame late.
+- **Measure, do not assume.** Apply each flight pose, measure the world box, and raise the piece if its lowest point is under the floor. The origin of a brick part is not its centre; reach the cell with the centre of the piece's box.
+- **Floor = top of the studs**, not the plate, when the base has studs: `8 mm * scale + 0.0017` over a base of plates.
+- **Rest lying flat.** Final rotation is a multiple of 90 degrees about horizontal axes plus a free spin about Z; a piece standing on its edge looks fake. The module picks the orientation with the lowest box.
+- **One cell per piece.** An 18 mm by 16 mm grid with +-1 mm of randomness (4 x 3 cells plus 2 behind the original position, for 10 pieces and the projectile). A 13 x 14 mm grid made pieces overlap on landing.
+- **Cells stay inside the frame and inside the base.** Compute the visible width at the depth of the nearest cell (half width = distance x 10.125 / focal length in mm, for a 36 mm sensor) and leave 10 mm for the length of a piece.
+- **Only for the cameras that asked for it:** if the horizontal cameras are already delivered, do the vertical variants separately.
+- Changing the `rotation_mode` of a piece placed earlier does not convert its rotation: save `matrix_world`, change the mode, reassign.
+- Use CONSTANT interpolation for visibility (`hide_render`); with an interpolated curve the figure and its copies are both visible for two frames.
 
-## Recipe in code
+## Procedure
+
+1. Key the figure to the impact frame (odd). Key the projectile: six poses from its departure to 10 frames after, a 14 mm arc, one turn about the axis perpendicular to the flight; it ends on the target surface.
+2. Burst the figure:
 
 ```python
-piso = 8 * SC + 0.0017; rnd = random.Random(13)
-sorpresa = dict(armR=-75, armL=-75, nod=1, head=...)
-E._aplicar(fig, sorpresa, fig['pos'])                 # pose without keying, to measure the head
-cab = centro de world_bbox(fig['P']['head'])
-# projectile: 6 poses (f_sale … f_sale+10), 14 mm arc, one turn about the axis perpendicular to the flight
-# after the impact: _vuelo_pieza(taza, f_imp, 10, celda, 0.010, rnd, piso)
-sueltas, toca, quieto = _desarma(fig, f_imp, sorpresa, celdas, rnd, piso)
+from break_apart import break_apart
+report = break_apart(figure_root, impact_frame=129, floor_z=floor, seed=13,
+                     cell=(0.018, 0.016), flight_frames=12, lift=0.02, hit_from=(-1, 0, 0))
 ```
-
-- `_desarma` copies each child mesh of the root (`o.copy()`, `animation_data_clear()`, no parent, `matrix_world` of the pose), shows it from `f_imp` with `aparece()` and hides the minifig with `fig_visible(fig, 1, f_imp)`.
-- `_vuelo_pieza(o, f0, dur, destino, h, rnd, piso, giros, bote)`: parabola of `dur` frames (10–14), extra height `h` (16–30 mm), `giros` (spins) 1–2, bounces of 4 mm and 1.2 mm; returns (frame at which it touches the floor, frame at which it is still).
-- Before changing the `rotation_mode` of a piece placed with `BK.apoyar`, save `matrix_world` and reassign it: changing the mode does not convert the rotation.
+   `report["events"]` lists the sound events by frame; `report["all_still"]` is the frame at which everything is at rest.
+3. Throw the projectile's own pieces (the cup, the domino) with the same function by treating them as a one-object root, or key them by hand; they use the same arc, the same bounces and the same floor measurement.
+4. Run the overlap QA over the window (`--frames 129-161 --every 2`) with the floor in `--ignore-group`.
+5. Look-dev 4-10 frames around the hit on the normal camera and the slow one: departure, mid-flight, impact, +2, +6, floor, still. Look for clipping with the table, floor and between pieces, and that nothing leaves the frame before it lands.
+6. Export the events to cues ([frames_to_cues.py](../../tools/brickfilm-kit/frames_to_cues.py)) and mix.
 
 ## Timings that worked (24 fps, twos)
 
 | Moment | Frame |
 |---|---|
-| The domino finishes falling and touches the cup | 118 |
+| The last domino finishes falling and touches the cup | 118 |
 | The cup leaves | 119 |
 | Hands forward (surprise) | 123 |
 | Impact and break-apart | 129 |
-| Pieces touch the floor | 139–143 |
+| Pieces touch the floor | 139-143 |
 | Everything still | 151 |
 
-In ×3 slow motion each frame is worth triple (impact at 387). In the Short, the 3.4 s slow motion with the impact at 1.5 s works as a twist.
+Slow motion x3: every frame is worth three (impact at 387). In a vertical short, 3.4 s of slow motion with the impact at 1.5 s works as a twist. Switch the pose curves to LINEAR for slow motion; keep visibility CONSTANT.
 
-## Slow motion
+## Camera that worked (9:16)
 
-`_v(..., 3, ...)` switches everything to LINEAR; visibility (`hide_render`) must stay CONSTANT. Interpolated, the minifig and its loose copies are visible at the same time for two frames.
+42 mm, f/16, at 19 cm, z = 0.057, looking at z = 0.026 between the table and the figure: the figure fills about 25 % of the height, with air above for the arc and floor below for the pieces. In a far high-angle shot of the chain the break-apart reads as a dot: the shot that tells it is this one.
 
 ## Errors and fixes
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| The cup goes through the table and the floor | `vuela()` with a fixed displacement and a blind fall | arc with a measured destination and floor from `world_bbox` |
-| "The idea is not understood" | the cup only fell; nobody received the blow | the hit has a consequence: break-apart |
-| The last domino goes through the table | it fell 90° with the table in the way | it falls 56° and leans on the edge; the cup within its reach |
+| The cup goes through the table and the floor | a fixed displacement and a blind fall | an arc with a measured destination and a floor from the world box |
+| "The idea is not understood" | the cup only fell; nobody received the blow | the hit has a consequence: the break-apart |
+| The last domino goes through the table | it fell 90 degrees with the table in the way | it falls 56 degrees and leans on the edge; the cup is within its reach |
 | Double pieces in slow motion | interpolated `hide_render` | CONSTANT on that curve |
-| Pieces overlapping when they land | 13 x 14 mm grid | 18 x 16 mm |
-| The torso is cut at the frame edge | extreme cell with a 50 mm focal length | open to 42 mm and leave a 10 mm margin on the edge cell |
+| Pieces overlap when they land | 13 x 14 mm grid | 18 x 16 mm |
+| The torso is cut at the frame edge | extreme cell with a 50 mm lens | open to 42 mm and keep a 10 mm margin on the edge cell |
 
-## Camera that worked (9:16)
+## Review criteria
 
-42 mm, f/16, at 19 cm, z = 0.057, looking at z = 0.026 between the table and the minifig: the minifig fills ~25 % of the height, with air above for the arc and floor below for the pieces. In the far high-angle shot of the chain the break-apart reads as a dot in the background; the shot that tells it is this one.
+No piece below or floating above the floor at rest; no overlap between landed pieces; every piece lands inside the frame; the hit has a visible cause and a sound; the surprise pose reads before the hit; the slow-motion version has no doubled pieces.
 
-## Review
+## Proven vs experimental
 
-Lookdev of 4–10 frames around the hit (departure, mid-flight, impact, +2, +6, floor, still) on the normal camera and the slow one; look for clipping with the table, floor and between pieces, and that no piece leaves the frame before landing.
+- **Proven:** the five steps, the grid sizes, the arm pose, the timings table and the camera (a production episode with a domino chain and a cup).
+- **Tested here:** `break_apart.py` on the example courier at frame 241 (17 pieces: every piece rests exactly on the floor in a check of the world boxes, originals hidden from the impact, copies hidden before it, 36 sound events; look at the frames before trusting the layout). Not tested: LDraw-imported figures with hundreds of parts, the slow-motion re-key, pieces thrown into other pieces.
+- The module spreads pieces on a simple grid sorted along the hit direction; for a figure with 10 pieces a hand-authored cell map still looks better.
+
+## Worked example
+
+On the example scene (courier, platforms, bridge) a break-apart at frame 241 looks like this:
+
+```python
+import sys; sys.path.insert(0, "tools/brickfilm-kit")
+import bpy
+from break_apart import break_apart
+bpy.ops.wm.open_mainfile(filepath="scene.blend")
+report = break_apart(bpy.data.objects["Courier rig"], impact_frame=241, floor_z=0.14 * 0.024,
+                     cell=(0.009, 0.008), flight_frames=12, lift=0.012, bounces=(0.002, 0.0006))
+print(report["all_still"], report["cells"])      # 261 17
+```
+The figure is whole at frame 239, a burst of boxes at 247, and a pile of pieces lying flat at 255 and 271. (The floor here is the stud tops of the platform, so a few pieces sit on studs; for a real shot choose cells over open plate.)

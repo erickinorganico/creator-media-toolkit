@@ -2,21 +2,131 @@
   "format": "essay",
   "title": "The empty curb",
   "beats": [
-    [
-      "What should this curb do?",
-      "One curb. Three jobs."
-    ],
-    [
-      "A parking space stores one car.",
-      "Use A: parking"
-    ],
-    [
-      "A loading zone serves different arrivals.",
-      "Use B: timed loading"
-    ],
-    [
-      "The same space can do both at different times.",
-      "Design the schedule, not just the space."
-    ]
+    {
+      "t": 0,
+      "narration": "What should this curb do?",
+      "headline": "One curb. Three jobs.",
+      "events": [
+        0,
+        0.8,
+        2.4
+      ],
+      "alt": "One curb. Three jobs."
+    },
+    {
+      "t": 4.2,
+      "narration": "A parking space stores one car.",
+      "headline": "Use A: parking",
+      "events": [
+        0,
+        0.9,
+        1.6,
+        3.2
+      ],
+      "alt": "Use A: parking"
+    },
+    {
+      "t": 9.6,
+      "narration": "A loading zone serves different arrivals.",
+      "headline": "Use B: timed loading",
+      "events": [
+        0,
+        1.2,
+        2.8
+      ],
+      "alt": "Use B: timed loading"
+    },
+    {
+      "t": 14.1,
+      "narration": "The same space can do both at different times.",
+      "headline": "Design the schedule, not just the space.",
+      "events": [
+        0,
+        2,
+        2.2
+      ],
+      "alt": "Design the schedule, not just the space."
+    }
+  ],
+  "version": 2,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "duration": 20,
+  "credits": "Original schematic; synthesized placeholder effects.",
+  "timing": "Estimated; align to the supplied voice for production.",
+  "cues": [
+    {
+      "t": 0,
+      "effect": "whoosh",
+      "gain_db": -24
+    },
+    {
+      "t": 0.8,
+      "effect": "tick",
+      "gain_db": -24
+    },
+    {
+      "t": 2.4,
+      "effect": "tick",
+      "gain_db": -24
+    },
+    {
+      "t": 4.2,
+      "effect": "whoosh",
+      "gain_db": -24
+    },
+    {
+      "t": 5.1000000000000005,
+      "effect": "tick",
+      "gain_db": -24
+    },
+    {
+      "t": 5.800000000000001,
+      "effect": "tick",
+      "gain_db": -24
+    },
+    {
+      "t": 7.4,
+      "effect": "tick",
+      "gain_db": -24
+    },
+    {
+      "t": 9.6,
+      "effect": "whoosh",
+      "gain_db": -24
+    },
+    {
+      "t": 10.799999999999999,
+      "effect": "tick",
+      "gain_db": -24
+    },
+    {
+      "t": 12.399999999999999,
+      "effect": "tick",
+      "gain_db": -24
+    },
+    {
+      "t": 14.1,
+      "effect": "whoosh",
+      "gain_db": -24
+    },
+    {
+      "t": 16.1,
+      "effect": "tick",
+      "gain_db": -24
+    },
+    {
+      "t": 16.3,
+      "effect": "tick",
+      "gain_db": -24
+    },
+    {
+      "t": 15.5,
+      "effect": "impact",
+      "gain_db": -18
+    }
   ]
 }

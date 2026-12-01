@@ -8,16 +8,30 @@
 
 | Time | Editorial job | Picture and cut |
 | --- | --- | --- |
-| 0–5 s | Ask the thesis question | Reveal one curb and emphasize the unchanged boundary |
-| 5–10 s | Show the first use | Cut to a parked car and hold the illustration |
-| 10–15 s | Contrast the second use | A moving vehicle traverses the same curb framing |
-| 15–20 s | Resolve with a schedule | Replace the vehicle with a day/evening allocation bar |
+| 0–4.2 | Ask the thesis question | Reveal curb, add label, pulse the boundary |
+| 4.2–9.6 | First use | Car enters, settles, adds a tag and a dim marker |
+| 9.6–14.1 | Second use | Loading door cue and a second arrival |
+| 14.1–20 | Resolve | Schedule fills, labels appear, final hold |
 
 ## Adapt it
 
 1. Choose a question and one observable contrast. Put the four script lines and supporting headlines in a copy of [project.json](project.json).
-2. Keep one visual anchor across the comparison shots. Change the `essay` drawing function in [render.py](../render.py) for your evidence. Use your own cleared footage or graphics and track the rights in the [credits template](../../../templates/asset-credits.csv).
+2. Keep one visual anchor across the comparison shots. Change the `essay` drawing function in [vertical_scenes.py](../vertical_scenes.py) for your evidence. Use your own cleared footage or graphics and track the rights in the [credits template](../../../templates/asset-credits.csv).
 3. Record or rehearse the narration. Leave room to inspect the diagram, and align a visual cut to the first word introducing each alternative.
 4. Run the [renderer](../README.md#run-from-the-repository-root). At 7 and 12 seconds verify the curb holds its position. At 17 seconds verify the final graphic clarifies the thesis without relying on narration.
 
 For footage, animated documents, word cues, and a full-size finishing pass, use [vertical documentary essay](../../../skills/vertical-documentary-essay/SKILL.md).
+
+
+## Reproducible review
+
+Final delivery: 1080x1920, 30 fps. The default has captions and action-linked synthesized effects, with **no spoken voice**. Estimated word positions are marked in `timeline.json`; real alignment and human listening/acting review remain pending. See the [shared voice workflow](../README.md#run-from-the-repository-root).
+
+Inspect the opening, every shot boundary ±1 frame, the consequence and the closing frame. Check phone-size captions, clipping, a muted pass, and an audio-only pass. A passing codec check does not approve acting or the lesson.
+
+```sh
+ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -show_entries format=duration -of compact video.mp4
+ffmpeg -i video.mp4 -af ebur128=peak=true -f null -
+```
+
+Compare the curb band at 7 and 12 seconds before the finishing pass: its position and pixels must match. Text uses a 50-design-unit left margin (112.5 final pixels); phrase captions sit around y=1305. Keep platform UI clear below the caption. The last graphic explains the schedule without audio.

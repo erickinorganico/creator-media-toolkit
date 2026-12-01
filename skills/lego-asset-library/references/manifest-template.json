@@ -1,0 +1,18 @@
+{
+  "id": "bank_deposit",
+  "note": "frames 1-60: a coin stack is built piece by piece; 61: click; 61-120: it slides into the vault; 121-144 still",
+  "concept": ["savings", "bank"],
+  "characters": "extras only",
+  "lips": false,
+  "text_in_3d": false,
+  "source": "scene script name, or model author and set (credit required)",
+  "rights": "own | CC BY 4.0 (author) | CCAL 2.0 (author)",
+  "scale": "8 mm per stud, metres, 1 LDU = 0.4 mm",
+  "start_pose": "empty table, vault door closed",
+  "quiet_frames": [12, 12],
+  "events": [{"frame": 61, "what": "click"}, {"frame": 121, "what": "door thud"}],
+  "dependencies": [],
+  "fps": 24,
+  "step": 2,
+  "supersedes": null
+}

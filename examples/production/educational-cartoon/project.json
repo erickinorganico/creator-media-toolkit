@@ -2,21 +2,276 @@
   "format": "cartoon",
   "title": "A ramp for the rover",
   "beats": [
-    [
-      "Pip wants to roll a toy rover onto a platform.",
-      "Goal: reach the platform."
-    ],
-    [
-      "The tall step stops the wheels.",
-      "Attempt: push straight ahead."
-    ],
-    [
-      "A ramp spreads the climb over a longer distance.",
-      "Try a longer, gentler path."
-    ],
-    [
-      "The rover reaches the same height along the ramp.",
-      "Same height, longer path."
-    ]
+    {
+      "t": 0,
+      "narration": "Pip wants to roll a toy rover onto a platform.",
+      "headline": "Goal: reach the platform.",
+      "events": []
+    },
+    {
+      "t": 4.4,
+      "narration": "The tall step stops the wheels.",
+      "headline": "Attempt: push straight ahead.",
+      "events": []
+    },
+    {
+      "t": 9.08,
+      "narration": "A ramp spreads the climb over a longer distance.",
+      "headline": "Try a longer, gentler path.",
+      "events": []
+    },
+    {
+      "t": 15.28,
+      "narration": "The rover reaches the same height along the ramp.",
+      "headline": "Same height, longer path.",
+      "events": []
+    }
+  ],
+  "version": 2,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "duration": 20,
+  "credits": "Original Pillow shapes and synthesized noise-burst foley stand-ins.",
+  "timing": "Estimated line and word timings; no voices included.",
+  "lines": [
+    {
+      "id": "01",
+      "character": "PIP",
+      "text": "It's one little step!",
+      "start": 0.2
+    },
+    {
+      "id": "02",
+      "character": "PIP",
+      "text": "Full speed.",
+      "start": 3.1
+    },
+    {
+      "id": "03",
+      "character": "PIP",
+      "text": "Nobody saw that.",
+      "start": 6.3
+    },
+    {
+      "id": "04",
+      "character": "PIP",
+      "text": "Make the climb longer.",
+      "start": 9.2
+    },
+    {
+      "id": "05",
+      "character": "PIP",
+      "text": "Same height.",
+      "start": 15.4
+    },
+    {
+      "id": "06",
+      "character": "PIP",
+      "text": "Longer road. Told you.",
+      "start": 17.3
+    }
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "t0": 0,
+      "t1": 1.6,
+      "kind": "table",
+      "scale": 1,
+      "pip": "proud"
+    },
+    {
+      "id": 2,
+      "t0": 1.6,
+      "t1": 2.98,
+      "kind": "single",
+      "scale": 1,
+      "pip": "proud"
+    },
+    {
+      "id": 3,
+      "t0": 2.98,
+      "t1": 4.4,
+      "kind": "table",
+      "scale": 1,
+      "pip": "point"
+    },
+    {
+      "id": 4,
+      "t0": 4.4,
+      "t1": 6.18,
+      "kind": "detail",
+      "scale": 1,
+      "pip": "worry"
+    },
+    {
+      "id": 5,
+      "t0": 6.18,
+      "t1": 7.9,
+      "kind": "single",
+      "scale": 1,
+      "pip": "worry"
+    },
+    {
+      "id": 6,
+      "t0": 7.9,
+      "t1": 9.08,
+      "kind": "reverse",
+      "scale": 1,
+      "pip": "worry"
+    },
+    {
+      "id": 7,
+      "t0": 9.08,
+      "t1": 11.2,
+      "kind": "single",
+      "scale": 1,
+      "pip": "idea"
+    },
+    {
+      "id": 8,
+      "t0": 11.2,
+      "t1": 13.6,
+      "kind": "crayon",
+      "scale": 1,
+      "pip": "idea"
+    },
+    {
+      "id": 9,
+      "t0": 13.6,
+      "t1": 15.28,
+      "kind": "table",
+      "scale": 1,
+      "pip": "smug"
+    },
+    {
+      "id": 10,
+      "t0": 15.28,
+      "t1": 17.18,
+      "kind": "detail",
+      "scale": 1,
+      "pip": "smug"
+    },
+    {
+      "id": 11,
+      "t0": 17.18,
+      "t1": 18.8,
+      "kind": "punch",
+      "scale": 1,
+      "pip": "proud"
+    },
+    {
+      "id": 12,
+      "t0": 18.8,
+      "t1": 20,
+      "kind": "table",
+      "scale": 1,
+      "pip": "smug"
+    }
+  ],
+  "cues": [
+    {
+      "t": 0,
+      "effect": "thud",
+      "gain_db": -18
+    },
+    {
+      "t": 2.2,
+      "effect": "pop",
+      "gain_db": -18
+    },
+    {
+      "t": 2.98,
+      "effect": "whoosh",
+      "gain_db": -18
+    },
+    {
+      "t": 3.8,
+      "effect": "whoosh",
+      "gain_db": -18
+    },
+    {
+      "t": 4.4,
+      "effect": "impact",
+      "gain_db": -18
+    },
+    {
+      "t": 4.7,
+      "effect": "pop",
+      "gain_db": -18
+    },
+    {
+      "t": 5.2,
+      "effect": "tick",
+      "gain_db": -18
+    },
+    {
+      "t": 5.4,
+      "effect": "tick",
+      "gain_db": -18
+    },
+    {
+      "t": 5.62,
+      "effect": "tick",
+      "gain_db": -18
+    },
+    {
+      "t": 10.4,
+      "effect": "pop",
+      "gain_db": -18
+    },
+    {
+      "t": 11.4,
+      "effect": "whoosh",
+      "gain_db": -18
+    },
+    {
+      "t": 12,
+      "effect": "whoosh",
+      "gain_db": -18
+    },
+    {
+      "t": 12.5,
+      "effect": "whoosh",
+      "gain_db": -18
+    },
+    {
+      "t": 13.1,
+      "effect": "whoosh",
+      "gain_db": -18
+    },
+    {
+      "t": 13.6,
+      "effect": "whoosh",
+      "gain_db": -18
+    },
+    {
+      "t": 14.2,
+      "effect": "impact",
+      "gain_db": -18
+    },
+    {
+      "t": 14.6,
+      "effect": "pop",
+      "gain_db": -18
+    },
+    {
+      "t": 16.4,
+      "effect": "click",
+      "gain_db": -18
+    },
+    {
+      "t": 18.2,
+      "effect": "impact",
+      "gain_db": -18
+    },
+    {
+      "t": 18.8,
+      "effect": "pop",
+      "gain_db": -18
+    }
   ]
 }

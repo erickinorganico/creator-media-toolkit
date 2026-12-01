@@ -2,21 +2,142 @@
   "format": "what-if",
   "title": "What if clocks stopped?",
   "beats": [
-    [
-      "Imagine every wall clock stops at noon.",
-      "Premise: wall clocks stop."
-    ],
-    [
-      "Two neighbors agree to meet when their shadows are shortest.",
-      "A new cue: the shortest shadow."
-    ],
-    [
-      "Clouds hide the shadows just before the meeting.",
-      "Complication: the cue disappears."
-    ],
-    [
-      "They switch to a shared bell and meet on the next ring.",
-      "Payoff: agree on a signal."
-    ]
+    {
+      "t": 0,
+      "narration": "Imagine every wall clock stops at noon.",
+      "headline": "Premise: wall clocks stop.",
+      "events": [
+        0.25,
+        0.8,
+        1.8
+      ]
+    },
+    {
+      "t": 3.15,
+      "narration": "Two neighbors agree to meet when their shadows are shortest.",
+      "headline": "A new cue: the shortest shadow.",
+      "events": [
+        0.25,
+        0.8,
+        1.8
+      ]
+    },
+    {
+      "t": 7.5,
+      "narration": "Clouds hide the shadows just before the meeting.",
+      "headline": "Complication: the cue disappears.",
+      "events": [
+        0.25,
+        0.8,
+        1.8
+      ]
+    },
+    {
+      "t": 11.05,
+      "narration": "They switch to a shared bell and meet on the next ring.",
+      "headline": "Payoff: agree on a signal.",
+      "events": [
+        0.25,
+        0.8,
+        1.8
+      ]
+    }
+  ],
+  "version": 2,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "timing": "Estimated at 2.5 words/s plus a 0.35 s pause; no voice included.",
+  "credits": "Original schematic and synthesized placeholder effects.",
+  "duration": 19.55,
+  "lines": [
+    {
+      "id": "01",
+      "text": "Imagine every wall clock stops at noon.",
+      "start": 0,
+      "end": 2.8
+    },
+    {
+      "id": "02",
+      "text": "Two neighbors agree to meet when their shadows are shortest.",
+      "start": 3.15,
+      "end": 7.15
+    },
+    {
+      "id": "03",
+      "text": "Clouds hide the shadows just before the meeting.",
+      "start": 7.5,
+      "end": 10.7
+    },
+    {
+      "id": "04",
+      "text": "They switch to a shared bell and meet on the next ring.",
+      "start": 11.05,
+      "end": 15.85
+    }
+  ],
+  "cues": [
+    {
+      "t": 0.25,
+      "effect": "tick",
+      "gain_db": -20
+    },
+    {
+      "t": 0.8,
+      "effect": "tick",
+      "gain_db": -20
+    },
+    {
+      "t": 1.8,
+      "effect": "tick",
+      "gain_db": -20
+    },
+    {
+      "t": 3.4,
+      "effect": "tick",
+      "gain_db": -20
+    },
+    {
+      "t": 3.95,
+      "effect": "tick",
+      "gain_db": -20
+    },
+    {
+      "t": 4.95,
+      "effect": "tick",
+      "gain_db": -20
+    },
+    {
+      "t": 7.75,
+      "effect": "rumble",
+      "gain_db": -20
+    },
+    {
+      "t": 8.3,
+      "effect": "rumble",
+      "gain_db": -20
+    },
+    {
+      "t": 9.3,
+      "effect": "rumble",
+      "gain_db": -20
+    },
+    {
+      "t": 11.3,
+      "effect": "bell",
+      "gain_db": -20
+    },
+    {
+      "t": 11.850000000000001,
+      "effect": "bell",
+      "gain_db": -20
+    },
+    {
+      "t": 12.850000000000001,
+      "effect": "bell",
+      "gain_db": -20
+    }
   ]
 }

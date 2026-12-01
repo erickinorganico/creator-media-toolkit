@@ -1,0 +1,56 @@
+{
+  "_comment": "Copy this file per series. Every skill, script and review reads these values instead of hard-coding them. Replace the example values with yours.",
+  "series": "your-series-name",
+  "canvas": {"width": 1080, "height": 1920, "fps": 30},
+  "palette": {
+    "accent": "#FF8A00",
+    "accent_2": "#FFC107",
+    "text": "#FFFFFF",
+    "text_secondary": "#E5EAF1",
+    "background": "#0A0A0C",
+    "panel": "#121216",
+    "panel_alt": "#1C1C22",
+    "muted": "#8A8A96",
+    "forbidden_hues": ["any hue not listed above, chosen per topic"]
+  },
+  "type": {
+    "family": "a geometric sans with weights 600 to 900 (self-hosted, covers your language's accents)",
+    "hook_headline": {"case": "upper", "size_px": [82, 94], "tracking_px": -2, "weight": 900, "keyword_color": "accent"},
+    "figure": {"size_px": [150, 230], "tracking_px": -6, "tabular_nums": true, "color": "accent"},
+    "caption": {"size_px": 70, "weight": 800, "words_per_group": [1, 3], "active_word_color": "accent", "outline": "none, soft shadow only"},
+    "source_credit": {"size_px": 22, "color": "muted"}
+  },
+  "layout_1080x1920": {
+    "safe_margin_pct": 5,
+    "beat_zone_y": [560, 1000],
+    "hero_zone_y": [930, 1300],
+    "caption_y": 1300,
+    "cta_y": 1490,
+    "next_chip_y": 1620,
+    "progress_bar_px": 8,
+    "logo": "top-right, from the 2nd beat"
+  },
+  "rhythm": {
+    "max_seconds_without_visual_change": 2.5,
+    "background_wipe_between_beats": true,
+    "wipe_direction": "alternate left/right",
+    "ken_burns_scale": [1.02, 1.10],
+    "drift_px": 16,
+    "punch_zoom": "forbidden",
+    "enter": {"translate_y_px": [34, 0], "scale": [0.97, 1.0], "ease": "cubic-out"},
+    "exit_s": 0.22,
+    "title_text_only_in_hook": true
+  },
+  "transitions": {"family": ["wipe with luminous edge", "blur push"], "avoid": ["fade as the only transition", "RGB split unless it is the style"]},
+  "sound": {
+    "master_lufs": -14,
+    "true_peak_dbtp": -1,
+    "music_gain_vs_full": 0.17,
+    "duck_under_voice_db": [-9, -11],
+    "sfx_guard_below_voice_db": 9,
+    "whoosh_max_share_of_cues": 0.10,
+    "min_true_silences": 2,
+    "roles": {"beat_in": "whoosh 0.2 s before", "number": "riser + impact + ticks", "chip": "click", "title": "ding", "cta": "shimmer + click"}
+  },
+  "delivery": {"max_seconds": 45, "max_mb": 7, "video_crf": 24, "video_maxrate": "1400k", "contact_sheet_frames": 9}
+}

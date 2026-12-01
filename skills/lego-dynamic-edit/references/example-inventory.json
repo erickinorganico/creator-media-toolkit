@@ -1,0 +1,5 @@
+{
+  "courier_main":  {"first": 1, "last": 479, "fps": 24, "step": 2},
+  "courier_close": {"first": 1, "last": 479, "fps": 24, "step": 2},
+  "bridge_insert": {"first": 1, "last": 479, "fps": 24, "step": 2}
+}

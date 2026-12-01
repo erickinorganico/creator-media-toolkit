@@ -1,0 +1,5 @@
+row,version,source_file,source_in,source_out,timeline_in,kind,cut_type,reason,transcript_excerpt,audio_treatment,flag,status,reviewer_note
+1,v01,A001_interview.mov,00:00:12.40,00:00:58.10,00:00:00.00,keep,hard cut,Opening: second take (first trails off),"Most people think the problem is the tool...",none,,locked,
+2,v01,A001_interview.mov,00:00:58.10,00:01:03.60,,cut,,Retake cue ("let me do that again"),"Let me do that again.",,,locked,
+3,v01,B002_screen.mp4,00:00:04.00,00:00:08.00,00:00:21.00,broll,cutaway,Shows the setting being named,"Open the export menu",A-roll audio continues (L-cut 0.4 s),,review,Check cursor is visible at 1x
+4,v01,A001_interview.mov,00:02:14.00,00:02:20.00,,cut,,Long pause and side comment,,,flag: keep? could be a deliberate beat,review,
