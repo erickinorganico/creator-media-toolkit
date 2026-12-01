@@ -10,31 +10,127 @@ categories:
   other-channels: "Documentary and essays"
 
 skills:
+  - { name: absurd-character-comedy, category: writing-packaging }
+  - { name: ai-cinematographer, category: generative }
+  - { name: ai-tool-demo-script, category: writing-packaging }
   - { name: animated-carousels, category: motion-editorial }
+  - { name: animated-episode-story-development, category: edu-2d }
+  - { name: apparel-video-studio, category: other-channels }
   - { name: audio-workflow, category: audio }
+  - { name: audiovisual-production, category: motion-editorial }
+  - { name: auditable-local-transcription, category: audio }
+  - { name: cartoon-motion-stability, category: code-animation-2d }
+  - { name: cartoon-studio, category: code-animation-2d }
+  - { name: character-3d-animation, category: lego-blender }
+  - { name: character-led-science-script, category: edu-2d }
+  - { name: cinema-collage-style, category: motion-editorial }
+  - { name: classified-file-intro, category: other-channels }
   - { name: code-animation-qa, category: code-animation-2d }
+  - { name: content-director, category: ops }
+  - { name: content-factory, category: ops }
   - { name: content-motion-studio, category: motion-editorial }
   - { name: content-strategy, category: ops }
+  - { name: countdown-series-production, category: motion-editorial }
+  - { name: creator-growth-methods, category: ops }
+  - { name: creator-script-writing, category: writing-packaging }
+  - { name: creator-video-outro, category: motion-editorial }
   - { name: depth-camera-2-5d, category: code-animation-2d }
+  - { name: documented-satire-edutainment, category: writing-packaging }
+  - { name: editorial-video-studio, category: other-channels }
+  - { name: editorial-video-thumbnails, category: writing-packaging }
   - { name: edu-animation-script, category: edu-2d }
+  - { name: edu-asset-design, category: edu-2d }
+  - { name: edu-episode-direct, category: edu-2d }
+  - { name: edu-episode-express, category: edu-2d }
+  - { name: edu-episode-prepare, category: edu-2d }
+  - { name: edu-episode-produce, category: edu-2d }
+  - { name: edutainment-scripts, category: writing-packaging }
+  - { name: elevenlabs-voice, category: audio }
+  - { name: ensemble-short-script, category: writing-packaging }
+  - { name: epic-vertical-essay, category: other-channels }
+  - { name: fitness-video-studio, category: other-channels }
+  - { name: from-scratch-build-video, category: motion-editorial }
   - { name: history-collage, category: motion-editorial }
+  - { name: history-collage-motion, category: motion-editorial }
   - { name: history-motion-qa, category: motion-editorial }
+  - { name: history-reel-edit, category: motion-editorial }
   - { name: history-reel-sound, category: audio }
   - { name: history-sound-transitions, category: audio }
+  - { name: ik-arm-contact, category: code-animation-2d }
+  - { name: intent-driven-cuts, category: motion-editorial }
   - { name: internet-archive-footage, category: motion-editorial }
+  - { name: laptop-3d-video, category: motion-editorial }
+  - { name: lego-3d-animation, category: lego-blender }
+  - { name: lego-asset-library, category: lego-blender }
+  - { name: lego-brickfilm-humor, category: lego-blender }
   - { name: lego-cinematic-camera, category: lego-blender }
+  - { name: lego-cinematic-finishing, category: lego-blender }
+  - { name: lego-cinematic-look, category: lego-blender }
+  - { name: lego-city-backgrounds, category: lego-blender }
+  - { name: lego-dynamic-edit, category: lego-blender }
+  - { name: lego-economics-script, category: lego-blender }
+  - { name: lego-grip-contact, category: lego-blender }
   - { name: lego-impact-breakapart, category: lego-blender }
+  - { name: lego-news-anchor-short, category: lego-blender }
+  - { name: lego-renderfarm-production, category: lego-blender }
+  - { name: lego-themed-scenes, category: lego-blender }
+  - { name: lego-thumbnails, category: lego-blender }
   - { name: literal-match-cut, category: motion-editorial }
+  - { name: living-backgrounds-code, category: code-animation-2d }
+  - { name: longform-cover-scene, category: code-animation-2d }
+  - { name: manimgx-local, category: motion-editorial }
+  - { name: marketing-harness, category: ops }
+  - { name: mechanical-melodrama-script, category: other-channels }
   - { name: media-kit-router, category: ops }
+  - { name: motion-craft, category: motion-editorial }
+  - { name: motion-library, category: motion-editorial }
+  - { name: motion-reel, category: motion-editorial }
+  - { name: motion-studio-direction, category: motion-editorial }
   - { name: motion-studio-method, category: motion-editorial }
+  - { name: nasa-media, category: motion-editorial }
+  - { name: organic-growth, category: ops }
+  - { name: painting-edit-opener, category: motion-editorial }
   - { name: pop-portrait-thumbnails, category: writing-packaging }
+  - { name: premium-audiovisual-system, category: motion-editorial }
+  - { name: premium-black-data-video, category: motion-editorial }
   - { name: public-domain-footage-sourcing, category: motion-editorial }
-  - { name: reference-video-analysis, category: ops }
+  - { name: raea, category: motion-editorial }
+  - { name: raea-bevy, category: motion-editorial }
+  - { name: ranked-list-video-scripts, category: writing-packaging }
+  - { name: reading-edit-fast-cut-style, category: motion-editorial }
+  - { name: real-footage-sourcing, category: motion-editorial }
+  - { name: real-media-sourcing, category: motion-editorial }
+  - { name: reference-led-carousel, category: motion-editorial }
+  - { name: reference-video-analysis, category: motion-editorial }
+  - { name: short-form-editorial-scripts, category: writing-packaging }
   - { name: shortform-research, category: ops }
+  - { name: sketch-comedy-scripts, category: writing-packaging }
+  - { name: social-caption-copy, category: writing-packaging }
+  - { name: social-publishing, category: ops }
+  - { name: stickman-cover-character, category: code-animation-2d }
+  - { name: stickman-cover-short, category: code-animation-2d }
+  - { name: stickman-deliverables, category: code-animation-2d }
   - { name: stickman-shot-direction, category: code-animation-2d }
+  - { name: stickman-video, category: code-animation-2d }
+  - { name: studio-resources, category: ops }
+  - { name: studio-tesseract-3d, category: motion-editorial }
+  - { name: studio-tesseract-design, category: motion-editorial }
+  - { name: studio-tesseract-editor, category: motion-editorial }
+  - { name: studio-tesseract-motion, category: motion-editorial }
+  - { name: studio-tesseract-video, category: motion-editorial }
   - { name: style-library-cards, category: motion-editorial }
+  - { name: technical-video-production, category: motion-editorial }
+  - { name: tesseract-local, category: motion-editorial }
+  - { name: two-character-comedy-scripts, category: writing-packaging }
+  - { name: uniforge3d-reference, category: lego-blender }
+  - { name: vertical-documentary-essay, category: other-channels }
   - { name: video-damage-and-print-textures, category: motion-editorial }
   - { name: video-hook, category: writing-packaging }
+  - { name: video-orchestration, category: ops }
   - { name: video-titles, category: writing-packaging }
+  - { name: visual-ai-models, category: generative }
   - { name: voice-pronunciation-prep, category: audio }
+  - { name: voiceover-pronunciation-qa, category: audio }
+  - { name: web-motion-design, category: other-channels }
   - { name: what-if-script, category: writing-packaging }
+  - { name: what-if-video-titles, category: writing-packaging }
