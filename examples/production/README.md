@@ -2,12 +2,12 @@
 
 Each example is a complete 20-second starter with four timed beats, an editable script, generated picture and sound, and caption delivery. The brickfilm generates a native Blender scene. The three vertical examples use Pillow for frame generation. All four use original geometric assets and synthesized cue sounds. The default exports have on-screen English text, a caption file, and a cue track. Supply a timed voice recording if you want spoken narration.
 
-| Example | Technique | Editable source |
+| Example | Animated preview | Full video |
 | --- | --- | --- |
-| [The Empty Curb](vertical-essay/README.md) | Voice-led editorial comparison | Scene drawing and project JSON |
-| [The Missing Bridge](brickfilm/README.md) | 3D brick animation and four cameras | Blender Python and generated .blend |
-| [What If Clocks Stopped?](what-if/README.md) | Speculative story in stick figures | Scene drawing and project JSON |
-| [A Ramp for the Rover](educational-cartoon/README.md) | Character-led educational animation | Scene drawing and project JSON |
+| [The Empty Curb](vertical-essay/README.md) | [![Editorial comparison](vertical-essay/preview.gif)](vertical-essay/README.md) | [MP4](vertical-essay/example.mp4) |
+| [The Missing Bridge](brickfilm/README.md) | [![Four-camera brickfilm](brickfilm/preview.gif)](brickfilm/README.md) | [MP4](brickfilm/example.mp4) |
+| [What If Clocks Stopped?](what-if/README.md) | [![Stick-figure scenario](what-if/preview.gif)](what-if/README.md) | [MP4](what-if/example.mp4) |
+| [A Ramp for the Rover](educational-cartoon/README.md) | [![Character-led science](educational-cartoon/preview.gif)](educational-cartoon/README.md) | [MP4](educational-cartoon/example.mp4) |
 
 ## Run from the repository root
 

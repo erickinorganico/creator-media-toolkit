@@ -1,5 +1,9 @@
 # The Empty Curb
 
+![Animated preview of The Empty Curb](preview.gif)
+
+[Watch or download the 20-second MP4 with sound](example.mp4).
+
 **Brief.** Demonstrate how the same curb can serve different uses at different times. The street is an original schematic, and the parking and loading cases are hypothetical. No traffic, policy, or usage statistics are implied.
 
 | Time | Editorial job | Picture and cut |

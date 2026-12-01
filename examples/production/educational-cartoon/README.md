@@ -1,5 +1,9 @@
 # A Ramp for the Rover
 
+![Animated preview of A Ramp for the Rover](preview.gif)
+
+[Watch or download the 20-second MP4 with sound](example.mp4).
+
 **Brief.** Pip needs to move a toy rover onto a platform. Compare a vertical step with a sloped route to the same height. Keep the same platform in every shot so the path is the variable.
 
 | Time | Story function | Teaching action |

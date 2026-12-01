@@ -8,7 +8,7 @@ Build a new format or adapt an existing one to your own topics, characters, asse
 
 ## Render a complete example
 
-Start with the [four runnable examples](examples/production/README.md). Each includes an English script, a timed storyboard, editable source, captions, generated audio cues, rendering instructions, and a step-by-step adaptation.
+Watch the [four animated previews and MP4s](examples/production/README.md), then open the example you want to make. Each includes an English script, timed storyboard, editable source, captions, rendering instructions, and a step-by-step adaptation.
 
 | Format | Runnable project |
 | --- | --- |

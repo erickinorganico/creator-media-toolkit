@@ -1,5 +1,9 @@
 # What If Clocks Stopped?
 
+![Animated preview of What If Clocks Stopped?](preview.gif)
+
+[Watch or download the 20-second MP4 with sound](example.mp4).
+
 **Brief.** Explore how two neighbors would agree on a meeting time if their wall clocks stopped. The premise, characters, and outcome are fictional. Treat the conclusion as a choice made by these characters.
 
 | Time | Story function | Picture |

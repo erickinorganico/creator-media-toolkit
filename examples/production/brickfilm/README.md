@@ -1,5 +1,9 @@
 # The Missing Bridge
 
+![Animated preview of The Missing Bridge](preview.gif)
+
+[Watch or download the 20-second MP4 with sound](example.mp4).
+
 **Brief.** An original brick-built courier comes to a gap, waits as a bridge slides into place, then crosses. The set, bridge, and character are constructed in code from boxes and cylinders.
 
 | Time | Frames | Camera and action |
