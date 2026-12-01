@@ -1,0 +1,220 @@
+[submodule "vendor/hyperframes"]
+	path = vendor/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+	branch = main
+	shallow = true
+[submodule "vendor/hyperframes-community-skills"]
+	path = vendor/hyperframes-community-skills
+	url = https://github.com/heygen-com/hyperframes-community-skills.git
+	branch = master
+	shallow = true
+[submodule "vendor/hyperframes-student-kit"]
+	path = vendor/hyperframes-student-kit
+	url = https://github.com/nateherkai/hyperframes-student-kit.git
+	branch = main
+	shallow = true
+[submodule "vendor/tesseract"]
+	path = vendor/tesseract
+	url = https://github.com/mirage-hq/Tesseract.git
+	branch = main
+	shallow = true
+[submodule "vendor/remotion-skills"]
+	path = vendor/remotion-skills
+	url = https://github.com/remotion-dev/skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/manimgx"]
+	path = vendor/manimgx
+	url = https://github.com/academa-labs/manimgx.git
+	branch = main
+	shallow = true
+[submodule "vendor/mort1d-motion-graphics"]
+	path = vendor/mort1d-motion-graphics
+	url = https://github.com/Mort1d/motion-graphics-skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/barty-motion-graphics"]
+	path = vendor/barty-motion-graphics
+	url = https://github.com/Barty-Bart/motion-graphics.git
+	branch = main
+	shallow = true
+[submodule "vendor/lottie-motion-design"]
+	path = vendor/lottie-motion-design
+	url = https://github.com/LottieFiles/motion-design-skill.git
+	branch = main
+	shallow = true
+[submodule "vendor/howseen-motion-design"]
+	path = vendor/howseen-motion-design
+	url = https://github.com/howseen-ai/claude-motion-design.git
+	branch = main
+	shallow = true
+[submodule "vendor/lemo-opuscar"]
+	path = vendor/lemo-opuscar
+	url = https://github.com/lemomo-ai/lemo-opuscar.git
+	branch = main
+	shallow = true
+[submodule "vendor/huashu-art-motion"]
+	path = vendor/huashu-art-motion
+	url = https://github.com/alchaincyf/huashu-art-motion.git
+	branch = main
+	shallow = true
+[submodule "vendor/cinecode"]
+	path = vendor/cinecode
+	url = https://github.com/sarpstar/cinecode.git
+	branch = main
+	shallow = true
+[submodule "vendor/stickman-video-director"]
+	path = vendor/stickman-video-director
+	url = https://github.com/kaomei/stickman-video-director.git
+	branch = main
+	shallow = true
+[submodule "vendor/claude-watch"]
+	path = vendor/claude-watch
+	url = https://github.com/taoufik123-collab/claude-watch.git
+	branch = main
+	shallow = true
+[submodule "vendor/hypit"]
+	path = vendor/hypit
+	url = https://github.com/hypit-ai/hypit.git
+	branch = main
+	shallow = true
+[submodule "vendor/rea"]
+	path = vendor/rea
+	url = https://github.com/morluto/rea.git
+	branch = main
+	shallow = true
+[submodule "vendor/ffmpeg-skill"]
+	path = vendor/ffmpeg-skill
+	url = https://github.com/kajisho5/ffmpeg-skill.git
+	branch = main
+	shallow = true
+[submodule "vendor/earshot"]
+	path = vendor/earshot
+	url = https://github.com/Leonxlnx/earshot.git
+	branch = main
+	shallow = true
+[submodule "vendor/brag"]
+	path = vendor/brag
+	url = https://github.com/latent-spaces/brag.git
+	branch = main
+	shallow = true
+[submodule "vendor/blender-skills"]
+	path = vendor/blender-skills
+	url = https://github.com/arjun988/blender-skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/import-ldraw"]
+	path = vendor/import-ldraw
+	url = https://github.com/TobyLobster/ImportLDraw.git
+	branch = master
+	shallow = true
+[submodule "vendor/claude-animation-base"]
+	path = vendor/claude-animation-base
+	url = https://github.com/JohnHeibel/ClaudeAnimationBase.git
+	branch = main
+	shallow = true
+[submodule "vendor/emil-skills"]
+	path = vendor/emil-skills
+	url = https://github.com/emilkowalski/skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/jakub-skills"]
+	path = vendor/jakub-skills
+	url = https://github.com/jakubkrehel/skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/anthropic-skills"]
+	path = vendor/anthropic-skills
+	url = https://github.com/anthropics/skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/gsap-skills"]
+	path = vendor/gsap-skills
+	url = https://github.com/greensock/gsap-skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/blender-claymation"]
+	path = vendor/blender-claymation
+	url = https://github.com/angrypenguinpng/blender-claymation-skill.git
+	branch = main
+	shallow = true
+[submodule "vendor/blender-mcp"]
+	path = vendor/blender-mcp
+	url = https://github.com/ahujasid/blender-mcp.git
+	branch = main
+	shallow = true
+[submodule "vendor/claude-animation-skill"]
+	path = vendor/claude-animation-skill
+	url = https://github.com/buildwithhanif/claude-animation-skill.git
+	branch = main
+	shallow = true
+[submodule "vendor/chaojifeng-video-design"]
+	path = vendor/chaojifeng-video-design
+	url = https://github.com/mileson/chaojifeng-video-design.git
+	branch = main
+	shallow = true
+[submodule "vendor/opus-video-skills"]
+	path = vendor/opus-video-skills
+	url = https://github.com/tuzhechen2005/opus-video-skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/charlie-motion-graphics"]
+	path = vendor/charlie-motion-graphics
+	url = https://github.com/charlie947/motion-graphics-skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/motion-prompt"]
+	path = vendor/motion-prompt
+	url = https://github.com/showheyohtaki/motion-prompt.git
+	branch = main
+	shallow = true
+[submodule "vendor/rea-video"]
+	path = vendor/rea-video
+	url = https://github.com/JuneYaooo/rea-video.git
+	branch = main
+	shallow = true
+[submodule "vendor/video-editor-skills"]
+	path = vendor/video-editor-skills
+	url = https://github.com/appariciojunior/video-editor-skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/renoise"]
+	path = vendor/renoise
+	url = https://github.com/renoise-ai/renoise-plugins-official.git
+	branch = main
+	shallow = true
+[submodule "vendor/youtube-agent-skill"]
+	path = vendor/youtube-agent-skill
+	url = https://github.com/Jakeschincariol/youtube-agent-skill.git
+	branch = main
+	shallow = true
+[submodule "vendor/instagram-agent-skill"]
+	path = vendor/instagram-agent-skill
+	url = https://github.com/Jakeschincariol/instagram-agent-skill.git
+	branch = main
+	shallow = true
+[submodule "vendor/social-media-research-skills"]
+	path = vendor/social-media-research-skills
+	url = https://github.com/ScrapeCreators/social-media-research-skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/youtube-shorts-generator"]
+	path = vendor/youtube-shorts-generator
+	url = https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator.git
+	branch = main
+	shallow = true
+[submodule "vendor/jwynia-agent-skills"]
+	path = vendor/jwynia-agent-skills
+	url = https://github.com/jwynia/agent-skills.git
+	branch = main
+	shallow = true
+[submodule "vendor/wayland"]
+	path = vendor/wayland
+	url = https://github.com/FerroxLabs/wayland.git
+	branch = main
+	shallow = true
+[submodule "vendor/gtm-agents"]
+	path = vendor/gtm-agents
+	url = https://github.com/gtmagents/gtm-agents.git
+	branch = main
+	shallow = true

@@ -23,3 +23,19 @@ See the [worked example](examples/desk-lamp.md) for a 30-second tutorial with a 
 | Compare optional tools by job | [Tool catalog](docs/tools.md) |
 
 The guides and templates require no setup. The optional short-form research script uses Python 3.10+ and the standard library. See [its instructions](tools/shortform-research/README.md).
+
+## Skills and upstream tools
+
+Browse the [skill catalog](catalog/SKILLS.md) or start with the [media kit router](skills/media-kit-router/SKILL.md). The `skills/` directory contains creator-facing instructions for writing, editing, animation, audio, and review.
+
+Clone the repo and link the bundled skills plus the core and recommended upstream skills with Git and Python 3.10+:
+
+```sh
+git clone https://github.com/erickinorganico/creator-media-toolkit.git
+cd creator-media-toolkit
+python scripts/sync_upstream.py
+```
+
+The sync script creates project-local links in `.agents/skills/` and `.claude/skills/`. Use `--only hyperframes tesseract` to select particular tools, `--no-fetch` to link available skills offline, or `--all` to fetch optional sources and additional references.
+
+The 44 submodules under `vendor/` are pinned to the exact upstream commits recorded in Git. To download all pinned submodules at clone time, use `git clone --recurse-submodules --shallow-submodules` with the repo URL. See [the source manifest](manifest/sources.yaml) for groups and licensing notes and [the motion workflow](workflows/hyperframes-tesseract.md) for a practical combination.

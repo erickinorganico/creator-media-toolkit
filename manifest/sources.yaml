@@ -1,0 +1,752 @@
+# Upstream repositories this studio depends on.
+#
+# Every source outside the `reference` group is a GIT SUBMODULE (dependency) under vendor/<id>/,
+# pinned to an exact upstream commit by this repo (see .gitmodules). No third-party code is copied
+# into this repo. `python scripts/sync_upstream.py` initializes the submodules (shallow) and links
+# the listed skill folders into .agents/skills/ and .claude/skills/ for Claude Code, Codex and Cursor.
+# `reference` sources are not submodules; `--all` clones them into vendor/_extra/ (git-ignored).
+# Adding a source: append it here, then `git submodule add --depth 1 -b <ref> https://github.com/<repo>.git vendor/<id>`.
+#
+# Fields
+#   id        local folder name under vendor/
+#   repo      GitHub owner/name
+#   ref       branch, tag or commit to check out (pin a commit for reproducible builds)
+#   license   short license note — READ the upstream LICENSE before commercial use
+#   role      what we use it for
+#   skills    folders (relative to repo root) that contain a SKILL.md to link
+#   link_as   optional rename map {folder_basename: new_skill_name} to avoid name clashes
+#   install   commands to run once after cloning (documented; run by bootstrap with --install)
+#   group     core | recommended | optional | reference   (sync installs core+recommended by default)
+#
+# Precedence: when two sources expose the same skill name, the FIRST source in this
+# file wins and later duplicates are skipped (see "duplicates" in the sync report).
+
+sources:
+
+  # ── 1. Code-driven video engines ────────────────────────────────────────────
+  - id: hyperframes
+    repo: heygen-com/hyperframes
+    ref: main            # last reviewed commit: 6515a90 (2026-11-21)
+    license: Apache-2.0
+    role: Main motion/video engine. HTML + GSAP compositions rendered to MP4 (CLI, Studio, block registry).
+    group: core
+    skills:
+      - skills/hyperframes
+      - skills/hyperframes-cli
+      - skills/hyperframes-registry
+      - skills/media-use
+      - skills/reverse-any-video
+      - skills/style-sampling
+      - skills/slideshow
+      - skills/remotion-to-hyperframes
+    install:
+      - npx hyperframes skills update      # official cleanup of obsolete hyperframes-* skills
+      - npx hyperframes browser ensure     # downloads chrome-headless-shell (~0.2 s/frame vs 1.5 s with system Chrome)
+    notes: >
+      Set HYPERFRAMES_NO_TELEMETRY=1. Do NOT set PUPPETEER_EXECUTABLE_PATH / CHROME_PATH / CHROME_BIN.
+      Obsolete (do not install): hyperframes-core, -animation, -audio, -creative, -keyframes, -studio, general-video.
+
+  - id: hyperframes-community-skills
+    repo: heygen-com/hyperframes-community-skills
+    ref: master
+    license: Apache-2.0
+    role: Community HyperFrames recipes (music composed in code with Strudel, 3D camera captions, explainers).
+    group: recommended
+    skills:
+      - skills/prod-by-claude
+      - skills/camera-3d-captions
+      - skills/vox-explainer
+      - skills/p5-paint-animation
+      - skills/session-story
+      - skills/day-in-my-life
+      - skills/duo
+
+  - id: hyperframes-student-kit
+    repo: nateherkai/hyperframes-student-kit
+    ref: main
+    license: MIT
+    role: Nate Herk's editing kit on top of HyperFrames (cut silences/mistakes, short-form edit, beats, website-to-video).
+    group: core
+    skills:
+      - .agents/skills/gsap
+      - .agents/skills/make-a-video
+      - .agents/skills/short-form-video
+      - .agents/skills/short-form-edit
+      - .agents/skills/edit-video
+      - .agents/skills/cut-silences
+      - .agents/skills/cut-mistakes
+      - .agents/skills/video-storytelling
+      - .agents/skills/hyperframes-video-beats
+      - .agents/skills/motion-showreel
+      - .agents/skills/website-to-hyperframes
+      - .agents/skills/style-library
+    notes: Its own hyperframes/hyperframes-cli/hyperframes-registry copies are skipped; the official ones win.
+
+  - id: herk-edit-kit
+    repo: nateherkai/herk-edit-kit
+    ref: main
+    license: MIT
+    role: Project template (open the folder in Claude Code/Codex). Same skills as the student kit.
+    group: reference
+    skills: []
+
+  - id: tesseract
+    repo: mirage-hq/Tesseract
+    ref: main            # binary used in production: tsrct 0.8.0
+    license: "Mirage TESSERACT Plugin Terms — commercial agreement required for companies with revenue >= US$1M/yr. Review before use."
+    role: '"After Effects + Premiere for agents": finishing, effects (glow, chromatic aberration, halation, grain), native editable text layers, audio layers, HDR export.'
+    group: core
+    skills:
+      - skills/tesseract-motion
+      - skills/tesseract-video
+      - skills/tesseract-editor
+      - skills/tesseract-design
+      - skills/tesseract-audio
+      - skills/tesseract-3d
+    install:
+      - "Windows/macOS: install the app from the repo Releases."
+      - "Linux sandbox: download the linux-x86_64 zip from Releases, verify sha256, run install.sh, apt-get install mesa-vulkan-drivers (lavapipe), then `tsrct telemetry disable`."
+    notes: "Export on Linux with: --encoder-backend external-ffmpeg-command --ffmpeg-path $(which ffmpeg)"
+
+  - id: remotion-skills
+    repo: remotion-dev/skills
+    ref: main
+    license: "Remotion License — free for individuals and companies up to 3 employees; company license above that."
+    role: React-based video (maps, captions, SaaS demos). Secondary engine; HyperFrames stays primary.
+    group: recommended
+    skills:
+      - skills/remotion-best-practices
+      - skills/remotion-create
+      - skills/remotion-render
+      - skills/remotion-captions
+      - skills/remotion-multimedia
+      - skills/remotion-maps
+      - skills/remotion-markup
+      - skills/remotion-saas
+      - skills/remotion-studio
+      - skills/remotion-docs
+      - skills/remotion-upgrade
+      - skills/remotion-interactivity
+      - skills/remotion-elements
+      - skills/remotion-license
+
+  - id: manimgx
+    repo: academa-labs/manimgx
+    ref: main
+    license: MIT (+ third-party licenses in LICENSES/)
+    role: Math / 3D explainer animation (Rust + wgpu, ~90x faster than ManimCE).
+    group: recommended
+    skills:
+      - skills/manimgx
+    install:
+      - pip install manimgx
+
+  # ── 2. Motion design skills ─────────────────────────────────────────────────
+  - id: mort1d-motion-graphics
+    repo: Mort1d/motion-graphics-skills
+    ref: main
+    license: MIT
+    role: Showreel-level motion graphics with real motion blur and original music composed to the beat.
+    group: core
+    skills:
+      - skills/motion-graphics
+
+  - id: barty-motion-graphics
+    repo: Barty-Bart/motion-graphics
+    ref: main
+    license: MIT
+    role: Explainers in 3 energy levels, talking-head B-roll, object separation, CC0 sound-effects library.
+    group: core
+    skills:
+      - skills/sound-effects
+      - skills/motion-broll
+      - skills/explainer-default
+      - skills/explainer-engaging
+      - skills/explainer-high-energy
+      - skills/object-separation
+
+  - id: lottie-motion-design
+    repo: LottieFiles/motion-design-skill
+    ref: main
+    license: MIT
+    role: Motion design principles (Lottie).
+    group: optional
+    skills:
+      - skills/motion-design
+    link_as: { motion-design: lottie-motion-design }
+
+  - id: howseen-motion-design
+    repo: howseen-ai/claude-motion-design
+    ref: main
+    license: MIT
+    role: Pure-code motion (HTML + Playwright + ffmpeg) for brand intros and launch films.
+    group: optional
+    skills:
+      - skill/motion-design
+    link_as: { motion-design: howseen-motion-design }
+
+  - id: lemo-opuscar
+    repo: lemomo-ai/lemo-opuscar
+    ref: main
+    license: "Proprietary / mixed (see LICENSE + LICENSES/). Review before commercial use."
+    role: Video director with 59 code-made film styles (anime, documentary, oil paint, ukiyo-e, evidence films…). Clones ~190 MB library on first use.
+    group: recommended
+    skills:
+      - plugin/skills/lemo-opuscar
+
+  - id: huashu-art-motion
+    repo: alchaincyf/huashu-art-motion
+    ref: main
+    license: MIT
+    role: 9 artistic animation "grammars" (docs in Chinese). Needs uv, ffmpeg, Playwright.
+    group: optional
+    skills:
+      - .
+    link_as: { ".": huashu-art-motion }
+
+  - id: cinecode
+    repo: sarpstar/cinecode
+    ref: main            # last reviewed commit: c8a3e75 (2026-11-13)
+    license: MIT
+    role: Cinematic code-video styles and templates.
+    group: optional
+    skills:
+      - .
+    link_as: { ".": cinecode }
+
+  - id: stickman-video-director
+    repo: kaomei/stickman-video-director
+    ref: main
+    license: MIT
+    role: "Stickman videos: script → clips → edit (community reference for our stickman line)."
+    group: recommended
+    skills:
+      - skills/directing-stickman-videos
+
+  # ── 3. Analysis, references, reverse engineering ────────────────────────────
+  - id: claude-watch
+    repo: taoufik123-collab/claude-watch
+    ref: main
+    license: MIT
+    role: "Agent \"watches\" a video: scene-change frames, cut rhythm, 0–10 s hook analysis, transcript → report.md."
+    group: core
+    skills:
+      - .
+    link_as: { ".": watch }
+    install:
+      - pip install yt-dlp openai-whisper
+
+  - id: hypit
+    repo: hypit-ai/hypit
+    ref: main
+    license: "Modified Apache-2.0 — no multi-tenant service, no paid redistribution without written permission."
+    role: Clone the structure of a viral video and rebuild it with your own material.
+    group: recommended
+    skills:
+      - skills/hypit
+    install:
+      - "Install the Hypit runtime following the repo README (the skill fails without it)."
+
+  - id: rea
+    repo: morluto/rea
+    ref: main
+    license: MIT
+    role: Reverse Engineer Anything — structured teardown of a reference.
+    group: optional
+    skills:
+      - .agents/skills/reverse-engineer-anything
+    install:
+      - npx rea-agents setup
+
+  # ── 4. Editing recorded footage & audio ─────────────────────────────────────
+  - id: ffmpeg-skill
+    repo: kajisho5/ffmpeg-skill
+    ref: main
+    license: MIT
+    role: "Natural-language editing of recorded video (42 Python scripts): cuts, 9:16, karaoke captions, ducking, platform QA (check.py --platform reels|tiktok|shorts) and 5-destination export."
+    group: core
+    skills:
+      - skills/ffmpeg-skill
+
+  - id: earshot
+    repo: Leonxlnx/earshot
+    ref: main
+    license: MIT
+    role: '"Ears" for agents: listen, score and generate frame-synced SFX (201-sound library). Also an MCP server.'
+    group: recommended
+    skills:
+      - skills/earshot
+      - skills/real-sound
+    install:
+      - pip install -e vendor/earshot
+      - "Register the MCP server in Claude Code / Codex as described in the repo README."
+
+  - id: brag
+    repo: latent-spaces/brag
+    ref: main
+    license: MIT
+    role: Analyze a repo and generate a launch teaser with sound and copy.
+    group: optional
+    skills:
+      - skills/brag
+      - skills/brag-slim
+
+  # ── 5. Blender / 3D ─────────────────────────────────────────────────────────
+  - id: blender-skills
+    repo: arjun988/blender-skills
+    ref: main
+    license: MIT
+    role: Blender rigging, animation, character art, cartoon and stop-motion styles (5 of 94 selected).
+    group: recommended
+    skills:
+      - .claude/skills/rigging
+      - .claude/skills/animation
+      - .claude/skills/character-artist
+      - .claude/skills/cartoon-style
+      - .claude/skills/stop-motion-craft-style
+    link_as:
+      rigging: blender-rigging
+      animation: blender-animation
+      character-artist: blender-character-artist
+      cartoon-style: blender-cartoon-style
+      stop-motion-craft-style: blender-stop-motion
+
+  - id: import-ldraw
+    repo: TobyLobster/ImportLDraw
+    ref: master
+    license: GPL-2.0
+    role: Blender add-on to import LDraw (LEGO) models. Used by the LEGO pipeline.
+    group: recommended
+    skills: []
+
+  - id: ldraw-parts-library
+    repo: gkjohnson/ldraw-parts-library
+    ref: master
+    license: "LDraw parts: CC BY 2.0 (see repo)"
+    role: Mirror of the LDraw parts library (the official complete.zip from ldraw.org is preferred).
+    group: optional
+    skills: []
+
+  - id: uniforge3d
+    repo: xibushu/UniForge3D
+    ref: main
+    license: see repo
+    role: Textured 3D asset (GLB) from a few unposed photos. Research code; needs NVIDIA GPU + CUDA + Linux/WSL.
+    group: reference
+    skills: []
+
+  # ── 6. Starter kits and examples (open as a working folder) ─────────────────
+  - id: claude-animation-base
+    repo: JohnHeibel/ClaudeAnimationBase
+    ref: main
+    license: MIT
+    role: Hand-painted cartoon kit with a ready character and 31 acted expressions (npm install first).
+    group: optional
+    skills: []
+
+  - id: mg-styles-15
+    repo: Vincentwei1021/mg-styles-15
+    ref: main
+    license: MIT
+    role: 15 motion-design styles, each with the exact prompt of a 10 s film. Demo videos are ~1.2 GB.
+    group: reference
+    skills: []
+
+  - id: pdoomvideo
+    repo: JohnHeibel/PDoomVideo
+    ref: main
+    license: see repo
+    role: Full source of a lyric music video made by Claude (structure reference).
+    group: reference
+    skills: []
+
+  - id: pdoom-video
+    repo: mexicat/pdoom-video
+    ref: main
+    license: see repo
+    role: Karaoke music video in three.js, 4K60 render with bun.
+    group: reference
+    skills: []
+
+  # ── 7. Prompt / idea libraries ──────────────────────────────────────────────
+  - id: opus-video-prompts
+    repo: joeseesun/opus-video-prompts
+    ref: main
+    license: see repo
+    role: Prompt and case library for code-made video.
+    group: reference
+    skills: []
+
+  - id: awesome-opus5-5-videos
+    repo: yihui-dev/awesome-opus5-5-videos
+    ref: main
+    license: see repo
+    role: Curated AI-made videos with prompts.
+    group: reference
+    skills: []
+
+  - id: awesome-claude-5-5-videos
+    repo: athemeroy/awesome-claude-5-5-videos
+    ref: main
+    license: see repo
+    role: Cases with source (301 made with Opus).
+    group: reference
+    skills: []
+
+  # ── 8. Design-engineering skills used for UI-motion pieces ──────────────────
+  - id: emil-skills
+    repo: emilkowalski/skills
+    ref: main
+    license: MIT
+    role: Animation taste and design engineering (choreography, animation vocabulary, reviews).
+    group: optional
+    skills:
+      - skills/emil-design-eng
+      - skills/animation-vocabulary
+      - skills/choreograph
+      - skills/review-animations
+      - skills/improve-animations
+
+  - id: jakub-skills
+    repo: jakubkrehel/skills
+    ref: main
+    license: MIT
+    role: Interface review by area (better-motion, better-typography, better-colors…).
+    group: optional
+    skills:
+      - skills/better-motion
+      - skills/better-typography
+      - skills/better-colors
+      - skills/better-layout
+
+  - id: anthropic-skills
+    repo: anthropics/skills
+    ref: main
+    license: see repo (per-skill)
+    role: Official Anthropic skills (frontend-design, canvas-design, algorithmic-art, slack-gif-creator).
+    group: optional
+    skills:
+      - skills/frontend-design
+      - skills/canvas-design
+      - skills/algorithmic-art
+      - skills/slack-gif-creator
+
+  # ── 9. JS animation libraries (installed per project with npm) ──────────────
+  - id: gsap
+    repo: greensock/GSAP
+    ref: master
+    license: GSAP Standard License (free, including commercial)
+    role: "Timeline animation used inside HyperFrames compositions. Install per project: npm i gsap"
+    group: reference
+    skills: []
+
+  - id: lottie-web
+    repo: airbnb/lottie-web
+    ref: master
+    license: MIT
+    role: Lottie playback. npm i lottie-web
+    group: reference
+    skills: []
+
+  - id: motion
+    repo: motiondivision/motion
+    ref: main
+    license: MIT
+    role: Motion (ex Framer Motion). npm i motion
+    group: reference
+    skills: []
+
+  # ── 10. Added 2026-11-30 from the Codex inventory on the production PC ──────
+  - id: gsap-skills
+    repo: greensock/gsap-skills
+    ref: main
+    license: MIT
+    role: Official GSAP agent skills (timeline, plugins, performance). Complements the gsap skill from the student kit.
+    group: recommended
+    skills:
+      - skills/gsap-core
+      - skills/gsap-timeline
+      - skills/gsap-plugins
+      - skills/gsap-performance
+      - skills/gsap-utils
+
+  - id: blender-claymation
+    repo: angrypenguinpng/blender-claymation-skill
+    ref: main
+    license: MIT
+    role: Claymation look and animation in Blender.
+    group: recommended
+    skills:
+      - .
+    link_as: { ".": blender-claymation }
+
+  - id: blender-mcp
+    repo: ahujasid/blender-mcp
+    ref: main
+    license: GPL-3.0
+    role: MCP server + Blender add-on so agents can drive a running Blender (cloned locally as mcp-for-blender).
+    group: optional
+    skills: []
+    install:
+      - "Install addon.py in Blender, then register the MCP server (uvx blender-mcp) in Claude Code / Codex."
+
+  - id: claude-animation-skill
+    repo: buildwithhanif/claude-animation-skill
+    ref: main
+    license: MIT
+    role: 2D cartoon animation skill (local adapter cartoon-2d-animation / claude-animation).
+    group: optional
+    skills:
+      - plugins/claude-animation/skills/claude-animation
+
+  - id: chaojifeng-video-design
+    repo: mileson/chaojifeng-video-design
+    ref: main
+    license: MIT
+    role: Video design direction (Chinese). Local adapter cartoon-studio points here.
+    group: optional
+    skills:
+      - .
+    link_as: { ".": chaojifeng-video-design }
+
+  - id: opus-video-skills
+    repo: tuzhechen2005/opus-video-skills
+    ref: main
+    license: MIT
+    role: kinetic-reel and painted-animation skills (painted-animation is installed in Codex).
+    group: optional
+    skills:
+      - skills/kinetic-reel
+      - skills/painted-animation
+
+  - id: charlie-motion-graphics
+    repo: charlie947/motion-graphics-skills
+    ref: main
+    license: MIT
+    role: 15 motion skills (animated charts, Apple-style launch film, 3D title sequence, loop cover, reel export, reference-to-motion).
+    group: recommended
+    skills:
+      - skills/animated-chart
+      - skills/apple-launch-film
+      - skills/launch-video
+      - skills/loop-cover
+      - skills/milestone-reveal
+      - skills/model-showdown
+      - skills/motion-brief-writer
+      - skills/motion-effects
+      - skills/motion-prompt-writer
+      - skills/reel-export
+      - skills/reference-to-motion
+      - skills/title-sequence-3d
+    notes: Its vox-explainer duplicates the HyperFrames community one; brand-intake and newsletter-promo are left out.
+
+  - id: motion-prompt
+    repo: showheyohtaki/motion-prompt
+    ref: main
+    license: MIT
+    role: Prepare motion prompts.
+    group: optional
+    skills:
+      - skills/motion-prompt
+
+  - id: rea-video
+    repo: JuneYaooo/rea-video
+    ref: main
+    license: see repo LICENSE
+    role: REA-Video — reverse-engineer a reference video (documented v0.1.0 on the PC).
+    group: optional
+    skills:
+      - skills/rea-video
+
+  - id: video-editor-skills
+    repo: appariciojunior/video-editor-skills
+    ref: main
+    license: see repo LICENSE
+    role: DaVinci Resolve editing skills (rough cut, b-roll, captions, motion overlays, music, export). Installed in Codex as resolve-*.
+    group: optional
+    skills:
+      - skills/rough-cut
+      - skills/broll
+      - skills/captions
+      - skills/motion-overlays
+      - skills/music-and-sound
+      - skills/voice-and-audio
+      - skills/vlog-pacing
+      - skills/youtube-export
+      - skills/resolve-scripting
+      - skills/video-editor-setup
+    link_as:
+      rough-cut: resolve-rough-cut
+      broll: resolve-broll
+      captions: resolve-captions
+      motion-overlays: resolve-motion-overlays
+      music-and-sound: resolve-music-and-sound
+      voice-and-audio: resolve-voice-and-audio
+      vlog-pacing: resolve-vlog-pacing
+      youtube-export: resolve-youtube-export
+      resolve-scripting: resolve-scripting
+      video-editor-setup: resolve-video-editor-setup
+
+  - id: renoise
+    repo: renoise-ai/renoise-plugins-official
+    ref: main
+    license: "no LICENSE file — review before redistribution"
+    role: Renoise plugin skills (director, storyboard canvas, video remake/fission, model routing). Installed as a Codex plugin (renoise 1.33.3).
+    group: optional
+    skills:
+      - skills/director
+      - skills/canvas
+      - skills/creative-direction
+      - skills/model-routing
+      - skills/video-remake
+      - skills/video-fission
+      - skills/renoise-cli
+      - skills/renoise-setup
+    link_as:
+      director: renoise-director
+      canvas: renoise-canvas
+      creative-direction: renoise-creative-direction
+      model-routing: renoise-model-routing
+      video-remake: renoise-video-remake
+      video-fission: renoise-video-fission
+
+  - id: youtube-agent-skill
+    repo: Jakeschincariol/youtube-agent-skill
+    ref: main
+    license: MIT
+    role: YouTube editorial cycle (plan, script, retention, package, shorts, SEO). Installed in Codex as creator-yt-*.
+    group: optional
+    skills:
+      - skills/yt-plan
+      - skills/yt-script
+      - skills/yt-retention
+      - skills/yt-package
+      - skills/yt-shorts
+      - skills/yt-edit
+      - skills/yt-viral
+
+  - id: instagram-agent-skill
+    repo: Jakeschincariol/instagram-agent-skill
+    ref: main
+    license: MIT
+    role: Instagram reels, stories, carousels, repurposing. Installed in Codex as creator-ig-*.
+    group: optional
+    skills:
+      - skills/ig-reel
+      - skills/ig-carousel
+      - skills/ig-story
+      - skills/ig-repurpose
+      - skills/ig-viral
+
+  - id: social-media-research-skills
+    repo: ScrapeCreators/social-media-research-skills
+    ref: main
+    license: MIT
+    role: Transcript intelligence, outlier posts, trend discovery, repurposing (needs a ScrapeCreators API key).
+    group: optional
+    skills:
+      - skills/transcript-intelligence
+      - skills/outlier-post-finder
+      - skills/trend-discovery
+      - skills/content-repurposing
+
+  - id: youtube-shorts-generator
+    repo: Anil-matcha/AI-Youtube-Shorts-Generator
+    ref: main
+    license: MIT
+    role: Extract Shorts from long videos.
+    group: optional
+    skills:
+      - .claude/skills/youtube-shorts-generator
+
+  - id: voicestudio
+    repo: debpalash/VoiceStudio
+    ref: main
+    license: AGPL-3.0
+    role: Local voice studio (TTS/cloning). Local fallback to ElevenLabs; check model licenses.
+    group: reference
+    skills: []
+
+  - id: voxcpm
+    repo: OpenBMB/VoxCPM
+    ref: main
+    license: Apache-2.0
+    role: Open TTS model (local, GPU).
+    group: reference
+    skills: []
+
+  - id: yue2-studio
+    repo: timoncool/YuE2-Studio
+    ref: main
+    license: MIT
+    role: Local music generation studio (YuE).
+    group: reference
+    skills: []
+
+  - id: whisper
+    repo: openai/whisper
+    ref: main
+    license: MIT
+    role: Local ASR (pip install openai-whisper).
+    group: reference
+    skills: []
+
+  - id: awesome-ai-motion
+    repo: guanmo-ai/awesome-ai-motion
+    ref: main
+    license: MIT
+    role: Curated AI motion references.
+    group: reference
+    skills: []
+
+  - id: awesome-claude-video-skills
+    repo: zhuyansen/awesome-claude-video-skills
+    ref: main
+    license: CC0-1.0
+    role: 180 video repos for agents, classified by type and safety level.
+    group: reference
+    skills: []
+
+  - id: austerlitz-film
+    repo: WinterArc21/Battle-of-Austerlitz-Film
+    ref: main
+    license: no LICENSE file
+    role: Reference project (historical film made with code).
+    group: reference
+    skills: []
+
+  - id: anatomy
+    repo: wheresryan22/anatomy
+    ref: main
+    license: MIT
+    role: Anatomy reference for character drawing.
+    group: reference
+    skills: []
+
+  # ── 11. Script-writing skills used by every line ────────────────────────────
+  - id: jwynia-agent-skills
+    repo: jwynia/agent-skills
+    ref: main
+    license: MIT (per skill)
+    role: joke-engineering — diagnose and fix punchlines.
+    group: recommended
+    skills:
+      - skills/creative/humor/joke-engineering
+
+  - id: wayland
+    repo: FerroxLabs/wayland
+    ref: main
+    license: "AGPL-3.0 (repo); the skill card says Apache-2.0 — review"
+    role: comedy-writer — joke structure, sketch, comedic characters.
+    group: recommended
+    skills:
+      - src/process/resources/skills-library/bodies/skills/creative-arts/comedy-writer
+
+  - id: gtm-agents
+    repo: gtmagents/gtm-agents
+    ref: main
+    license: Apache-2.0
+    role: scriptwriting — hook/problem/solution/proof/CTA for sales pieces.
+    group: recommended
+    skills:
+      - plugins/video-marketing/skills/scriptwriting

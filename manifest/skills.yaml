@@ -1,0 +1,40 @@
+categories:
+  lego-blender: "LEGO / Blender 3D"
+  code-animation-2d: "2D/2.5D animation by code (stickman, covers, rigs)"
+  edu-2d: "Educational 2D animation"
+  motion-editorial: "Motion, editorial and premium pieces"
+  generative: "Generative video & image direction"
+  audio: "Voice and sound"
+  writing-packaging: "Scripts, hooks, titles, thumbnails, copy"
+  ops: "Production system, strategy and publishing"
+  other-channels: "Documentary and essays"
+
+skills:
+  - { name: animated-carousels, category: motion-editorial }
+  - { name: audio-workflow, category: audio }
+  - { name: code-animation-qa, category: code-animation-2d }
+  - { name: content-motion-studio, category: motion-editorial }
+  - { name: content-strategy, category: ops }
+  - { name: depth-camera-2-5d, category: code-animation-2d }
+  - { name: edu-animation-script, category: edu-2d }
+  - { name: history-collage, category: motion-editorial }
+  - { name: history-motion-qa, category: motion-editorial }
+  - { name: history-reel-sound, category: audio }
+  - { name: history-sound-transitions, category: audio }
+  - { name: internet-archive-footage, category: motion-editorial }
+  - { name: lego-cinematic-camera, category: lego-blender }
+  - { name: lego-impact-breakapart, category: lego-blender }
+  - { name: literal-match-cut, category: motion-editorial }
+  - { name: media-kit-router, category: ops }
+  - { name: motion-studio-method, category: motion-editorial }
+  - { name: pop-portrait-thumbnails, category: writing-packaging }
+  - { name: public-domain-footage-sourcing, category: motion-editorial }
+  - { name: reference-video-analysis, category: ops }
+  - { name: shortform-research, category: ops }
+  - { name: stickman-shot-direction, category: code-animation-2d }
+  - { name: style-library-cards, category: motion-editorial }
+  - { name: video-damage-and-print-textures, category: motion-editorial }
+  - { name: video-hook, category: writing-packaging }
+  - { name: video-titles, category: writing-packaging }
+  - { name: voice-pronunciation-prep, category: audio }
+  - { name: what-if-script, category: writing-packaging }

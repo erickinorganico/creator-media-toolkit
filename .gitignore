@@ -6,3 +6,6 @@ jobs/
 media/
 renders/
 exports/
+/.agents/skills/
+/.claude/skills/
+/vendor/_extra/
