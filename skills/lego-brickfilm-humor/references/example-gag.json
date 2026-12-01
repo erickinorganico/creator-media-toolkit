@@ -1,0 +1,7 @@
+{"name": "plate seats (the brickfilm example)", "fps": 24, "speed": 1.0, "twos": true,
+ "setup":        {"start": 201, "frames": 24},
+ "escalation":   {"start": 225, "frames": 80},
+ "anticipation": {"start": 305, "frames": 8},
+ "action":       {"start": 313, "frames": 4},
+ "hold":         {"start": 317, "frames": 24},
+ "cut_after":    5}

@@ -1,0 +1,13 @@
+{
+  "version": "SCRIPT-v1",
+  "pause": 0.15,
+  "tail": 0.3,
+  "dedication": {"text": "For (your sign-off text, exact)", "seconds": 3.0},
+  "lines": [
+    {"id": "01", "character": "KID", "text": "It's just one little step!", "path": "audio/01.wav"},
+    {"id": "02", "character": "SHOWOFF", "text": "Watch. Full speed.", "path": "audio/02.wav"},
+    {"id": "03a", "character": "KID", "text": "Wait, what?", "path": "audio/03a.wav"},
+    {"id": "03b", "character": "SHOWOFF", "text": "Wait, what?", "path": "audio/03b.wav"},
+    {"id": "04", "character": null, "text": "(silent shout)", "silent": true, "seconds": 0.8}
+  ]
+}

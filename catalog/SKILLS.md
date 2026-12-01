@@ -11,18 +11,18 @@ In-house skills: **126** (folder `skills/`). Upstream skills are linked by `scri
 | Skill | Use it when |
 |---|---|
 | [`character-3d-animation`](../skills/character-3d-animation/SKILL.md) | Start from cleared concept art or recorded reference and define turnaround, rig, expression, and export needs. |
-| [`lego-3d-animation`](../skills/lego-3d-animation/SKILL.md) | Produce an original 3D brickfilm in Blender from scene blocking to finished image sequences. Use for brick-built sets, figure rigs, miniature camera coverage, contact… |
-| [`lego-asset-library`](../skills/lego-asset-library/SKILL.md) | Index models, rigs, animations, and sets by source, rights, scale, pose, and required dependencies. |
-| [`lego-brickfilm-humor`](../skills/lego-brickfilm-humor/SKILL.md) | Build a gag around limitations of brick geometry, rigid joints, or pieces visibly rearranging. |
-| [`lego-cinematic-camera`](../skills/lego-cinematic-camera/SKILL.md) | Plan readable camera movement for miniature brick animation in Blender. |
-| [`lego-cinematic-finishing`](../skills/lego-cinematic-finishing/SKILL.md) | Finish a brickfilm picture edit with color, type, captions, and a dialogue-led sound mix. Use to review miniature highlights, cadence, graphics, and export quality. |
-| [`lego-cinematic-look`](../skills/lego-cinematic-look/SKILL.md) | Use physically plausible light direction, materials, and camera height for miniature scale. |
-| [`lego-city-backgrounds`](../skills/lego-city-backgrounds/SKILL.md) | Select modular buildings at consistent scale and assign clear foreground, middle, and background tiers. |
+| [`lego-3d-animation`](../skills/lego-3d-animation/SKILL.md) | Build a short brick-built (LDraw / minifigure-style) 3D animation in Blender with Python only, from script to delivered MP4. Covers real miniature scale, LDraw parts… |
+| [`lego-asset-library`](../skills/lego-asset-library/SKILL.md) | Plan, render, catalogue and reuse a library of brick-animation clips and assets: what makes a clip reusable (one action, quiet buffers, no text or faces), a manifest… |
+| [`lego-brickfilm-humor`](../skills/lego-brickfilm-humor/SKILL.md) | Write, direct and time physical gags for brick-built minifigure-style animation: five laws of brick humour, a catalogue of reusable gags with recipes and frame counts,… |
+| [`lego-cinematic-camera`](../skills/lego-cinematic-camera/SKILL.md) | Plan and program the camera for a brick-built 3D shot in Blender so every shot has a movement that means something: orbit, crane, dolly zoom, rack focus, overhead,… |
+| [`lego-cinematic-finishing`](../skills/lego-cinematic-finishing/SKILL.md) | Finish an already-rendered brick-animation edit: text placed behind the subject with masks, heavy-sans kickers and tag plates, 3-word burned subtitles, brick-wall and… |
+| [`lego-cinematic-look`](../skills/lego-cinematic-look/SKILL.md) | Light and grade a brick-built 3D shot in Blender/Cycles so it stops looking flat, washed out, diorama-like or boring: near-black backgrounds, one hard side key plus a… |
+| [`lego-city-backgrounds`](../skills/lego-city-backgrounds/SKILL.md) | Build brick-built city backgrounds in Blender from community-built modular buildings (the LDraw Official Model Repository), cleaned of text, instanced in three depth… |
 | [`lego-economics-script`](../skills/lego-economics-script/SKILL.md) | Choose one economic relationship and a defensible source for each empirical claim. |
-| [`lego-grip-contact`](../skills/lego-grip-contact/SKILL.md) | Locate the actual palm or claw pivot and place a grip target on the held prop mesh. |
-| [`lego-impact-breakapart`](../skills/lego-impact-breakapart/SKILL.md) | Use this in 3D LEGO animation (Blender) when something hits a minifig or model and it breaks apart into pieces that fly, fall and bounce, or when a thrown piece has to… |
+| [`lego-grip-contact`](../skills/lego-grip-contact/SKILL.md) | Make a minifigure-style hand really hold, take, hand over and release a prop in Blender, and prove that nothing passes through anything: the geometry of the C-shaped… |
+| [`lego-impact-breakapart`](../skills/lego-impact-breakapart/SKILL.md) | Animate 'something hits it and it falls apart' for brick-built figures and models in Blender: a visible cause, a projectile on a measured arc, a surprise pose before… |
 | [`lego-news-anchor-short`](../skills/lego-news-anchor-short/SKILL.md) | Choose one timely verifiable fact and write a brief setup, one context beat, and one result. |
-| [`lego-renderfarm-production`](../skills/lego-renderfarm-production/SKILL.md) | Test one representative Blender frame locally before dispatching a batch. |
+| [`lego-renderfarm-production`](../skills/lego-renderfarm-production/SKILL.md) | Produce long brick-animation videos with a render farm that is only a folder: look-dev before queueing, hash-verified batches, rendering only the frames the edit uses… |
 | [`lego-themed-scenes`](../skills/lego-themed-scenes/SKILL.md) | Choose a small set of recognizable props and colors that signal the theme. |
 | [`lego-thumbnails`](../skills/lego-thumbnails/SKILL.md) | Design around one brick character action or physical change readable on a small screen. |
 | [`uniforge3d-reference`](../skills/uniforge3d-reference/SKILL.md) | Identify the modeling or reconstruction question and read the primary method and available implementation. |
@@ -31,45 +31,45 @@ In-house skills: **126** (folder `skills/`). Upstream skills are linked by `scri
 
 | Skill | Use it when |
 |---|---|
-| [`cartoon-motion-stability`](../skills/cartoon-motion-stability/SKILL.md) | Separate camera travel, body motion, face animation, and background effects so each can be inspected. |
-| [`cartoon-studio`](../skills/cartoon-studio/SKILL.md) | Choose whether the shot needs flat sprites, layered 2.5D, or actual 3D before selecting a renderer. |
+| [`cartoon-motion-stability`](../skills/cartoon-motion-stability/SKILL.md) | Prevent and fix vibration, repetitive bouncing and involuntary jumps of 2D cartoon characters built from atlases, poses or rigs, while keeping deliberate gestures and… |
+| [`cartoon-studio`](../skills/cartoon-studio/SKILL.md) | Decide and plan how to make a cartoon with flat 2D characters inside lit 3D sets: choose between a flat coded scene, 2.5D depth parallax and a lit 3D set in Blender,… |
 | [`code-animation-qa`](../skills/code-animation-qa/SKILL.md) | Inspect code-rendered video for motion, framing, typography, and compositing defects. Use for contact sheets, frame strips, or preview-to-export comparisons. |
-| [`depth-camera-2-5d`](../skills/depth-camera-2-5d/SKILL.md) | Design camera movement that preserves depth and clean edges in layered footage. |
-| [`ik-arm-contact`](../skills/ik-arm-contact/SKILL.md) | Define named targets for grips or footfalls in the coordinate space used by the rig. |
-| [`living-backgrounds-code`](../skills/living-backgrounds-code/SKILL.md) | Separate set planes and light sources before choosing ambient movement. |
-| [`longform-cover-scene`](../skills/longform-cover-scene/SKILL.md) | Identify the key promise made by the cover and the character or motif carrying it. |
-| [`stickman-cover-character`](../skills/stickman-cover-character/SKILL.md) | Build an original silhouette with named pivots for the torso, limbs, head, and props. |
+| [`depth-camera-2-5d`](../skills/depth-camera-2-5d/SKILL.md) | Move a virtual camera over illustrations or photos with a depth map (2.5D parallax in WebGL or canvas) without rubber-band stretching, double figures, edge strips or… |
+| [`ik-arm-contact`](../skills/ik-arm-contact/SKILL.md) | Make 2D or 2.5D characters whose arms (and feet) reach and touch things without elbow flips, stiff arms, hands in the air or limbs through bodies: named targets… |
+| [`living-backgrounds-code`](../skills/living-backgrounds-code/SKILL.md) | Draw by code the background of an animated scene so it reads as a place with light and life instead of a flat grey plate: where the set comes from, a three-colour… |
+| [`longform-cover-scene`](../skills/longform-cover-scene/SKILL.md) | Animate or rebuild by code a 16:9 scene of a long video with the cover character: beats from the real voice (or from estimated timings for a block with no voice yet), a… |
+| [`stickman-cover-character`](../skills/stickman-cover-character/SKILL.md) | Draw, rig and animate by code a recurring thumbnail-style character (big black head, large eyes, chest emblem, sticker outline) on a stateless render(t) canvas:… |
 | [`stickman-cover-short`](../skills/stickman-cover-short/SKILL.md) | Translate one cover promise into a readable opening pose and one action that changes the scene. |
-| [`stickman-deliverables`](../skills/stickman-deliverables/SKILL.md) | Package versioned scene source, render, cover, captions, credits, and reproduction instructions. |
-| [`stickman-shot-direction`](../skills/stickman-shot-direction/SKILL.md) | Direct clear stick-figure action and reactions. |
-| [`stickman-video`](../skills/stickman-video/SKILL.md) | Build a beat sheet around simple silhouettes, props, and readable actions before choosing rigs. |
+| [`stickman-deliverables`](../skills/stickman-deliverables/SKILL.md) | Turn an approved 16:9 stick-figure episode into its release package without re-animating: 3 parts plus 2 Shorts cut at sentence silences, a vertical 9:16 version, A/B… |
+| [`stickman-shot-direction`](../skills/stickman-shot-direction/SKILL.md) | Write and fix the individual shots of a stick-figure animation: block cycle of 8 to 12 beats, storyboard fields per beat, a shot template anchored to words, acting… |
+| [`stickman-video`](../skills/stickman-video/SKILL.md) | Produce a stick-figure animation by code from script to delivery: voice take and per-word timings, beat skeleton and animatic, shots written as stateless render(t)… |
 
 ### Educational 2D animation
 
 | Skill | Use it when |
 |---|---|
-| [`animated-episode-story-development`](../skills/animated-episode-story-development/SKILL.md) | Define the intended audience and establish character roles, world rules, and the core conflict in a one-page brief. |
-| [`character-led-science-script`](../skills/character-led-science-script/SKILL.md) | Write an educational cartoon around a character's goal, failed attempt, scientific test, and visible result. Use for short science stories, recurring characters, and… |
-| [`edu-animation-script`](../skills/edu-animation-script/SKILL.md) | Write educational animation around a decision and visible consequence. |
-| [`edu-asset-design`](../skills/edu-asset-design/SKILL.md) | Define what the asset must teach, which poses or states it needs, and how large it appears on-screen. |
-| [`edu-episode-direct`](../skills/edu-episode-direct/SKILL.md) | Translate the script into shot sizes, character intentions, blocking, and triggers for changes in expression. |
-| [`edu-episode-express`](../skills/edu-episode-express/SKILL.md) | Start from approved script, timed narration, reusable rig, and a versioned output directory. |
-| [`edu-episode-prepare`](../skills/edu-episode-prepare/SKILL.md) | Gather approved script, storyboard, voice or scratch timing, assets, fonts, and renderer settings in a job folder. |
-| [`edu-episode-produce`](../skills/edu-episode-produce/SKILL.md) | Assemble shot timings, effect cues, captions, voice, music, and room tone on separate tracks. |
+| [`animated-episode-story-development`](../skills/animated-episode-story-development/SKILL.md) | Build the one-page brief and story spine for a short animated episode before any dialogue: audience, cast with wants and flaws (no fixed posts), world rules of the… |
+| [`character-led-science-script`](../skills/character-led-science-script/SKILL.md) | Write a short educational cartoon where a character wants something, makes a costly decision that leaves a material trace, and then uses a verified science idea to get… |
+| [`edu-animation-script`](../skills/edu-animation-script/SKILL.md) | Turn an educational cartoon idea into an engine-ready script package: beat sheet with a time budget, numbered dialogue with action and picture notes, word-count and… |
+| [`edu-asset-design`](../skills/edu-asset-design/SKILL.md) | Design a new original piece for a 2D educational cartoon (an object, plush, creature or environment) in the series' hand-drawn style, drawn by code and reusable: look… |
+| [`edu-episode-direct`](../skills/edu-episode-direct/SKILL.md) | Write the direction of a 2D vertical educational episode: a shot table with a reading per shot, acting per phrase, camera values, reverse shots with a foreground… |
+| [`edu-episode-express`](../skills/edu-episode-express/SKILL.md) | Orchestrate a 2D vertical educational episode from approved script to verified MP4 with the fewest loops: order of stages, human gates, time targets (about 23 minutes… |
+| [`edu-episode-prepare`](../skills/edu-episode-prepare/SKILL.md) | Start or resume a 2D vertical educational episode that already has approved voice takes: read only the documents that govern, check for another session working on the… |
+| [`edu-episode-produce`](../skills/edu-episode-produce/SKILL.md) | Sound, render, verify and deliver a directed 2D vertical educational episode: a cue sheet with one sound per visible action, peak-aligned to the contact frame and… |
 
 ### Motion, editorial and premium pieces
 
 | Skill | Use it when |
 |---|---|
 | [`animated-carousels`](../skills/animated-carousels/SKILL.md) | Plan a carousel made from short motion clips. |
-| [`audiovisual-production`](../skills/audiovisual-production/SKILL.md) | Sort the brief into writing, footage, design, motion, audio, or finishing and identify the affected outputs. |
-| [`cinema-collage-style`](../skills/cinema-collage-style/SKILL.md) | Set a coherent palette and define larger background planes, cutout silhouettes, headline treatments, and small detail layers. |
+| [`audiovisual-production`](../skills/audiovisual-production/SKILL.md) | Control a media production from brief to versioned master: sort a request into writing, footage, design, motion, audio or finishing, find which outputs and layers a… |
+| [`cinema-collage-style`](../skills/cinema-collage-style/SKILL.md) | Produce a 60-70 s vertical video in a velvet, film-textured 'cinema collage' style: classical paintings and archive video as 2.5D layers with a giant word behind the… |
 | [`content-motion-studio`](../skills/content-motion-studio/SKILL.md) | Run a versioned motion-video production from brief and storyboard to asset list, review renders, and handoff. Use for recurring formats or renderer-based workflows. |
 | [`countdown-series-production`](../skills/countdown-series-production/SKILL.md) | Put rank, title, evidence, shot, and narration into a structured episode list. |
 | [`creator-video-outro`](../skills/creator-video-outro/SKILL.md) | Write one next action and tie it to the viewer's reason for finishing the video. |
 | [`from-scratch-build-video`](../skills/from-scratch-build-video/SKILL.md) | Choose a real build with an outcome and record the initial state, obstacles, experiments, and final proof. |
 | [`history-collage`](../skills/history-collage/SKILL.md) | Use this to cut out people or objects from historical photos, integrate them into the background (light, color, shadow) and animate them as a collage with measured… |
-| [`history-collage-motion`](../skills/history-collage-motion/SKILL.md) | Gather cleared photographs and accurate dates before designing scene plates. |
+| [`history-collage-motion`](../skills/history-collage-motion/SKILL.md) | Produce a vertical history-style reel built from cut-out people and objects from archival photos, integrated into a background and animated as a paper collage with… |
 | [`history-motion-qa`](../skills/history-motion-qa/SKILL.md) | Read-only QA of a narrated motion-graphics or collage video before handoff. Checks composition and motion defects in sampled frames (ghost alpha, cut limbs, z-order,… |
 | [`internet-archive-footage`](../skills/internet-archive-footage/SKILL.md) | Search and download free archive material from the Internet Archive (archive.org) for videos: old Prelinger films (period b-roll, 16/35 mm film), 78 rpm records and… |
 | [`laptop-3d-video`](../skills/laptop-3d-video/SKILL.md) | Block a device with a screen plane and decide what the physical motion and interface each communicate. |
@@ -80,8 +80,8 @@ In-house skills: **126** (folder `skills/`). Upstream skills are linked by `scri
 | [`motion-studio-direction`](../skills/motion-studio-direction/SKILL.md) | Define the brief as viewer question, tone, duration, delivery format, and available assets. |
 | [`motion-studio-method`](../skills/motion-studio-method/SKILL.md) | Develop the look and motion language of an explainer, title sequence, or promo through style frames, an animatic, critique, and production-ready revisions. |
 | [`nasa-media`](../skills/nasa-media/SKILL.md) | Search NASA Image and Video Library by mission, place, or phenomenon and open the individual item record. |
-| [`painting-edit-opener`](../skills/painting-edit-opener/SKILL.md) | Select a cleared artwork with a subject or gesture that supports the opening line. |
-| [`premium-audiovisual-system`](../skills/premium-audiovisual-system/SKILL.md) | Create a consistent type, layout, color, transition, and sound system for a video series. Use when building reusable graphics or auditing consistency across cuts. |
+| [`painting-edit-opener`](../skills/painting-edit-opener/SKILL.md) | Build or rebuild a 3-second vertical hook over a public-domain painting in the 'painting edit' style: a diagonal slit of light opening on a recognisable detail, a black… |
+| [`premium-audiovisual-system`](../skills/premium-audiovisual-system/SKILL.md) | Define and enforce one visual and sound system for a series of short vertical videos, quizzes or carousels: a restrained palette with one accent, type scale and layout… |
 | [`premium-black-data-video`](../skills/premium-black-data-video/SKILL.md) | Design a high-contrast, dark-background data video. Use for verified numbers, chart reveals, typographic hierarchy, and phone-size legibility checks. |
 | [`public-domain-footage-sourcing`](../skills/public-domain-footage-sourcing/SKILL.md) | Use to find, verify, download and credit public-domain video clips and images by script (Moving Image Archive, NASA, archive.org, The Met Open Access) for coded videos,… |
 | [`raea`](../skills/raea/SKILL.md) | Verify local Raea availability and identify a compatible project template before committing to the renderer. |
@@ -110,24 +110,24 @@ In-house skills: **126** (folder `skills/`). Upstream skills are linked by `scri
 
 | Skill | Use it when |
 |---|---|
-| [`fast-paced-retention-editing`](../skills/fast-paced-retention-editing/SKILL.md) | Build an engaging, fast-paced edit for Shorts, Reels, TikTok, or a high-energy YouTube sequence. Use for dopamine editing, retention edits, pattern interrupts, visual… |
+| [`fast-paced-retention-editing`](../skills/fast-paced-retention-editing/SKILL.md) | Plan, cut, sound and measure a fast, retention-oriented edit for Shorts, Reels, TikTok or a high-energy stretch of a longer video. Builds a beat map (what viewers… |
 | [`history-reel-edit`](../skills/history-reel-edit/SKILL.md) | Edit a documentary or history short from narration, interviews, archive footage, photographs, or maps. Use for story structure, archival B-roll, date and source checks,… |
-| [`intent-driven-cuts`](../skills/intent-driven-cuts/SKILL.md) | Choose and time editorial cuts for filmed footage, animation, screen recordings, and narrated essays. Use for J-cuts, L-cuts, match cuts, smash cuts, inserts, montage,… |
-| [`lego-dynamic-edit`](../skills/lego-dynamic-edit/SKILL.md) | Conform rendered brick animation into a paced multicamera edit. Use for LEGO-style footage, render inventories, edit decision lists, gag timing, shot replacement, and… |
-| [`literal-match-cut`](../skills/literal-match-cut/SKILL.md) | Build graphic match cuts from repeated objects or motifs. Use to align the subject between shots, time a rapid sequence, and spot drift on a frame strip. |
-| [`professional-video-editing`](../skills/professional-video-editing/SKILL.md) | Edit recorded footage into a professional short, tutorial, interview, or long-form video. Use for proxies, selects, rough cuts, multicam, dialogue cleanup, picture… |
-| [`reading-edit-fast-cut-style`](../skills/reading-edit-fast-cut-style/SKILL.md) | Edit a fast vertical essay, literary reading, narrated montage, or spoken-word video using timed typography, archive footage, graphic match cuts, collage, and… |
+| [`intent-driven-cuts`](../skills/intent-driven-cuts/SKILL.md) | Choose, time and review each cut or transition by what the viewer must understand or feel at that change of shot. Covers match cuts, cut on action, J-cuts and L-cuts,… |
+| [`lego-dynamic-edit`](../skills/lego-dynamic-edit/SKILL.md) | Conform rendered brick-animation footage into a fast multicamera cut: shot inventory and catalogue, edit decision list (EDL) with frame-accurate source offsets, 1.2-2.8… |
+| [`literal-match-cut`](../skills/literal-match-cut/SKILL.md) | Build, by code, a graphic match cut of aligned public-domain pictures (circles such as clocks and globes, faces aligned on the eyes, or cut-out objects) whose content… |
+| [`professional-video-editing`](../skills/professional-video-editing/SKILL.md) | Edit recorded footage (talking head, tutorial, interview, vlog, class, multicam, long-form) into a finished video: ingest and proxies, sync, transcript-driven dialogue… |
+| [`reading-edit-fast-cut-style`](../skills/reading-edit-fast-cut-style/SKILL.md) | Edit a vertical text-on-screen reading (a quote, passage, essay or poem read aloud) as a fast-cut 1080x1920 piece: verbatim words timed to the voice, public-domain… |
 | [`studio-tesseract-editor`](../skills/studio-tesseract-editor/SKILL.md) | Edit footage in a versioned Tesseract timeline with named picture and audio tracks. Use for trim, cut, reorder, caption sync, effect timing, and checking a rendered… |
 
 ### Voice and sound
 
 | Skill | Use it when |
 |---|---|
-| [`audio-workflow`](../skills/audio-workflow/SKILL.md) | Mix and finish speech, music, and sound effects for creator videos. Use for dialogue cleanup, continuity, room tone, ducking, foley, loudness, peak checks, and… |
-| [`auditable-local-transcription`](../skills/auditable-local-transcription/SKILL.md) | Transcribe recordings locally with word or segment timestamps and an audit trail. Use for dialogue logging, caption preparation, and verification of low-confidence… |
+| [`audio-workflow`](../skills/audio-workflow/SKILL.md) | Clean, mix and finish audio for creator videos: dialogue cleanup and EQ, room tone and continuity, music beds with ducking, sound effects chosen by on-screen action and… |
+| [`auditable-local-transcription`](../skills/auditable-local-transcription/SKILL.md) | Transcribe recordings on your own machine with word timestamps and an audit trail: clean mono audio, one or more local speech engines, chunking with overlap, hashes and… |
 | [`elevenlabs-voice`](../skills/elevenlabs-voice/SKILL.md) | Prepare and approve the narration, voice authorization, model, pronunciation notes, and expected credit use. |
 | [`history-reel-sound`](../skills/history-reel-sound/SKILL.md) | Use this for the ElevenLabs voice-over (one take), word-synced subtitles, voice-ducked music and foley of a history-channel-style reel. |
-| [`history-sound-transitions`](../skills/history-sound-transitions/SKILL.md) | Designs and audits cuts with a narrative cause and their material sound (paper, page, ink, bars, punchline silences) in Python/Pillow pieces for the history channel.… |
+| [`history-sound-transitions`](../skills/history-sound-transitions/SKILL.md) | Design and audit cuts that have a narrative cause and a material sound (paper tear, page turn, ink spill, bars, punchline silences) for code-built collage or… |
 | [`voice-pronunciation-prep`](../skills/voice-pronunciation-prep/SKILL.md) | Prepare narration text and fix isolated pronunciation errors. |
 | [`voiceover-pronunciation-qa`](../skills/voiceover-pronunciation-qa/SKILL.md) | Review narration pronunciation, timing, and clean edits. Use for names, numbers, acronyms, speech synthesis, and checking a replacement take against picture. |
 
@@ -135,23 +135,23 @@ In-house skills: **126** (folder `skills/`). Upstream skills are linked by `scri
 
 | Skill | Use it when |
 |---|---|
-| [`absurd-character-comedy`](../skills/absurd-character-comedy/SKILL.md) | Give each character a concrete want and an incompatible way to get it. |
+| [`absurd-character-comedy`](../skills/absurd-character-comedy/SKILL.md) | Give an educational script personality when it has facts but no voice: per-character wants, protected image, blind spot and defense, comic engines (vanity, confident… |
 | [`ai-tool-demo-script`](../skills/ai-tool-demo-script/SKILL.md) | Write a hands-on AI tool demo around one verified action and a visible outcome. Use for tutorials, short reviews, and screen-recorded demonstrations. |
 | [`creator-script-writing`](../skills/creator-script-writing/SKILL.md) | Write a spoken script for a creator video. Use to turn audience intent and source material into an opening promise, picture beats, escalation, and a demonstrable payoff. |
-| [`documented-satire-edutainment`](../skills/documented-satire-edutainment/SKILL.md) | Identify the verified contradiction the joke will expose and gather sources for factual claims. |
+| [`documented-satire-edutainment`](../skills/documented-satire-edutainment/SKILL.md) | Write or rewrite original educational scripts with satire, dark humor and spoken clarity from verifiable sources: one-sentence takeaway, a causal spine with bisagras,… |
 | [`editorial-video-thumbnails`](../skills/editorial-video-thumbnails/SKILL.md) | Use the video argument, target audience, and title to brief three distinct cover concepts. |
-| [`edutainment-scripts`](../skills/edutainment-scripts/SKILL.md) | Pick the character or narrative voice that has a reason to explain the subject. |
+| [`edutainment-scripts`](../skills/edutainment-scripts/SKILL.md) | Write or rewrite spoken-word educational scripts with personality: choose the voice that has a reason to explain (an opinionated narrator or a scene with characters),… |
 | [`ensemble-short-script`](../skills/ensemble-short-script/SKILL.md) | Give each character a clear point of view in the first beat and establish the practical situation with an image. |
 | [`pop-portrait-thumbnails`](../skills/pop-portrait-thumbnails/SKILL.md) | Create portrait thumbnails with a readable subject and concise text. |
 | [`ranked-list-video-scripts`](../skills/ranked-list-video-scripts/SKILL.md) | Choose a ranking rule and record evidence for every entry. |
 | [`short-form-editorial-scripts`](../skills/short-form-editorial-scripts/SKILL.md) | Write a timed short-form script with one editorial angle, verifiable evidence, and a clear visual payoff. Use for Reels, Shorts, and video essays. |
-| [`sketch-comedy-scripts`](../skills/sketch-comedy-scripts/SKILL.md) | Assign a clear intention and worldview to each character, then put them in a situation where those views conflict. |
+| [`sketch-comedy-scripts`](../skills/sketch-comedy-scripts/SKILL.md) | Design and review short educational character sketches with deadpan absurdity, clashing egos, satire of authority, interruptions and metafiction, in the mechanism-first… |
 | [`social-caption-copy`](../skills/social-caption-copy/SKILL.md) | Lead with the useful outcome or question and write a compact caption that matches the actual video. |
 | [`two-character-comedy-scripts`](../skills/two-character-comedy-scripts/SKILL.md) | Define two original personalities with clashing goals, speech rhythms, and methods. |
-| [`video-hook`](../skills/video-hook/SKILL.md) | Write, cut, or diagnose the opening of a creator video. Use for short-form scroll stops, long-form cold opens, hook variants, opening visuals, and checking whether a… |
+| [`video-hook`](../skills/video-hook/SKILL.md) | Write, score, stage and audit the opening of a creator video: the first frame, the first spoken line and the on-screen text of a Short, reel, TikTok, long-form cold… |
 | [`video-titles`](../skills/video-titles/SKILL.md) | Generate and evaluate title and thumbnail pairs for creator videos. Use for packaging, testing distinct angles, and checking that the video fulfills the promise. |
-| [`what-if-script`](../skills/what-if-script/SKILL.md) | Write a counterfactual video, speculative history, or character-driven what-if story. Use to define a changed condition, ground its consequences in evidence, build… |
-| [`what-if-video-titles`](../skills/what-if-video-titles/SKILL.md) | Phrase the premise as one understandable change and pair it with a concrete stake. |
+| [`what-if-script`](../skills/what-if-script/SKILL.md) | Write or repair the script of a counterfactual 'What if...?' video, long or short: question at second 0, fantasy before story, a real number with a comparison and… |
+| [`what-if-video-titles`](../skills/what-if-video-titles/SKILL.md) | Write and test titles for hypothetical What if videos (long, Shorts, reels, TikTok) so the premise comes first as a clear question with a concrete stake: a title… |
 
 ### Production system, strategy and publishing
 
@@ -176,10 +176,10 @@ In-house skills: **126** (folder `skills/`). Upstream skills are linked by `scri
 | [`apparel-video-studio`](../skills/apparel-video-studio/SKILL.md) | Choose the garment detail each shot should reveal and plan a mix of silhouette, texture, and movement. |
 | [`classified-file-intro`](../skills/classified-file-intro/SKILL.md) | Plan a reveal from folder surface to selected evidence and a legible topic line. |
 | [`editorial-video-studio`](../skills/editorial-video-studio/SKILL.md) | Turn an editorial argument, essay, or documentary brief into a video with shot planning, sourced imagery, graphics, narration, and review. |
-| [`epic-vertical-essay`](../skills/epic-vertical-essay/SKILL.md) | Build a short argument as alternating narration, iconic image, and breathing room. |
+| [`epic-vertical-essay`](../skills/epic-vertical-essay/SKILL.md) | Turn a short voice recording (a 15-60 s philosophical quote, reflection or classical fragment) into an epic 9:16 essay: a strong opening of real footage and famous… |
 | [`fitness-video-studio`](../skills/fitness-video-studio/SKILL.md) | Choose one exercise, habit, or audience question and define the exact takeaway. |
 | [`mechanical-melodrama-script`](../skills/mechanical-melodrama-script/SKILL.md) | Make a device or system the center of a personal dilemma with two conflicting intentions. |
-| [`vertical-documentary-essay`](../skills/vertical-documentary-essay/SKILL.md) | Build a 9:16 documentary essay around timed narration, sourced evidence, archival montage, animated documents, typography, and a voice-led sound mix. Use for opinion… |
+| [`vertical-documentary-essay`](../skills/vertical-documentary-essay/SKILL.md) | Cut a recorded voice-over (video essay, reflection, social critique) into a 9:16 documentary essay in HyperFrames: very fast cuts locked to the voice, the narrator's… |
 | [`web-motion-design`](../skills/web-motion-design/SKILL.md) | Design motion for creator sites with interaction intent, performance, keyboard support, and reduced-motion states. Use for transitions and storytelling on the web. |
 
 ## Upstream sources

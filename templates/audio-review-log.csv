@@ -1,0 +1,6 @@
+timestamp_s,event,what_was_checked,method,result,fix_if_any
+0.0,opening,First word audible; no click at the first frame,listened on headphones,,
+,voice entry,Dialogue enters cleanly over music,listened on headphones and phone speaker,,
+,cut or transition,Join has no click or missing room tone,listened + waveform,,
+,densest moment,Music and effects do not mask consonants,listened on a small speaker,,
+,closing,Last word not faded; tail not clipped,listened + measured,,

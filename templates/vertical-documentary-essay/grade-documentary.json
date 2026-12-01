@@ -1,0 +1,10 @@
+{
+  "_comment": "Documentary grade: teal-leaning shadows, amber highlights, grain, vignette. Apply to every photo and video through your renderer's colour-grading feature (HyperFrames: data-color-grading / media-treatment), not with CSS filters. Heavily saturated material (neon, concerts) gets saturation a further -0.15.",
+  "adjust": {"contrast": 0.2, "saturation": -0.22, "vibrance": 0.08, "temperature": 0.1, "blacks": -0.14, "highlights": -0.16, "shadows": 0.04},
+  "wheels": {
+    "shadows": {"hue": 195, "amount": 0.28, "level": -0.03},
+    "midtones": {"hue": 30, "amount": 0.08, "level": 0},
+    "highlights": {"hue": 38, "amount": 0.22, "level": 0}
+  },
+  "details": {"vignette": 0.34, "vignetteFeather": 0.7, "grain": 0.18, "grainSize": 0.24, "grainRoughness": 0.6}
+}

@@ -1,0 +1,5 @@
+phrase_id,start_s,end_s,start_frame,end_frame,text_verbatim,focal_word,device,text_zone,picture_or_clip,treatment,sound_cue,match_cut_no,real_video,dark_damage,source_credit,rights_note
+t0,0.00,1.50,0,45,TITLE WORD,TITLE,title on dark + damage then native text-behind,centre,portrait,heavy damage frames 0 6 11,tape rewind + deep hit on word,,no,yes,,
+p1,1.50,5.20,45,156,first phrase,key noun,match cut 1 of 2,top-left then right,10 portraits aligned on the eyes,tint per image,shutter per image,1,no,no,,
+p2,5.20,8.00,156,240,second phrase,verb,old-film gate,3 yellow words spread across,archive clip 3 s,flicker scratches weave,projector hum + whoosh,,yes,no,,public domain per archive; not verified
+p3,8.00,11.00,240,330,third phrase,last word,fanned cards + arc,arc over cards + big word bottom,3 cards at -13 / 2 / 15 deg,dust on black,soft pop per card,,no,no,,
