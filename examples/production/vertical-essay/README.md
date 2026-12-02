@@ -4,6 +4,12 @@
 
 [Watch or download the 20-second MP4 with sound](example.mp4).
 
+### Production excerpt
+
+![Four frames from a montage built around recurring paintings and timed words](production-frames.jpg)
+
+[Watch the four-second excerpt](production-excerpt.mp4). From 00:00 to 00:02, the short holds a large word over a painting before switching the image as the idea changes. From 00:02 to 00:04, a darker image introduces contrast and the landscape returns as a visual refrain. Study the fixed text anchor across the cuts, then try the same device with your own cleared imagery. The excerpt is silent and retains the original Spanish typography.
+
 **Brief.** Demonstrate how the same curb can serve different uses at different times. The street is an original schematic, and the parking and loading cases are hypothetical. No traffic, policy, or usage statistics are implied.
 
 | Time | Editorial job | Picture and cut |

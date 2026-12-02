@@ -5,6 +5,8 @@ description: "Organize reusable typography, transitions, camera moves, and effec
 
 # Creator motion references
 
-1. Index techniques by transition, typography, camera, composition, or effect and note engine requirements.
-2. Open the sample closest to the current brief and extract timing and layering principles.
-3. Adapt the technique with distinct assets and verify it in a small render before promoting it into the library.
+## Workflow
+
+1. Index each technique by editorial job, input assets, renderer, dependencies, and example duration.
+2. Record observable timing and layering independently from inferred implementation, then build a small original test.
+3. Verify clean preview and export before adding it as a reusable preset.

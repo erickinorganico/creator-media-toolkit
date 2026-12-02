@@ -5,7 +5,9 @@ description: "Edit a documentary or history short from narration, interviews, ar
 
 # history reel edit
 
-1. Write the event, causal turn, and payoff in one sentence each. Record a primary or reputable source for important names, dates, places, and claims.
-2. Cut the narration first. Separate documented evidence from illustrations. For each beat, use proof, geographic context, a relevant detail, or a reaction. Label reenactments or illustrations when viewers could mistake them for evidence.
-3. Time the cutaway to the word or action it explains. Hold maps, numbers, and dates until legible. Use J/L cuts and room tone where a switch in picture should not interrupt the thought.
+## Workflow
+
+1. Create a claim and source table for dates, names, and causal statements before polishing narration.
+2. Assign shots as evidence, place, action, or reaction. Carry narration across cutaways and keep reconstructed imagery labelled.
+3. Check captions and pronunciations against sources, verify media rights, and hold dates or maps long enough to read.
 4. Build a shot sheet carrying timestamp, spoken line, visual, rights, and editorial purpose. Review first cut muted and again with sound for source fidelity, subtitle timing, and pacing. Deliver a credited master and caption file.

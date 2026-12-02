@@ -5,6 +5,8 @@ description: "Translate one cover promise into a readable opening pose and one a
 
 # Animated stick-figure cover shorts
 
-1. Translate one cover promise into a readable opening pose and one action that changes the scene.
-2. Time camera, type, and a sound cue around the action and give the resulting pose a readable hold.
-3. Inspect all crops for hands, headline, face, and gesture at phone size.
+## Workflow
+
+1. Identify the cover pose and one action that changes what the viewer expects.
+2. Block anticipation, action, and hold with silhouette and prop contact. Tie typography and a single accent to the reveal.
+3. Review the first frame, action frame, and end hold across intended crops. Verify hands and text remain clear.

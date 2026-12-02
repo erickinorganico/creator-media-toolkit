@@ -5,6 +5,8 @@ description: "Choose a ranking rule and record evidence for every entry."
 
 # Ranked-list video scripts
 
-1. Choose a ranking rule and record evidence for every entry.
-2. Establish the stakes in the first beat and give each item an identifiable detail that changes the viewer's expectation.
-3. Check ordering, noun and number pronunciation, and give the last entry a clear payoff.
+## Workflow
+
+1. State who is ranking, the selection window, and the criteria. Keep popularity and quality measures explicit.
+2. Give each rank one verifiable detail and a new visual, budgeting the longest item before recording.
+3. Compare spoken ranks, titles, captions, and source data against the locked list. Explain ties or uncertainty.

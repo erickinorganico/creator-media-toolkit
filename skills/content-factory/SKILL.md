@@ -5,6 +5,8 @@ description: "Organize repeatable creator production across briefs, scripts, edi
 
 # Repeatable content production
 
-1. Define how an idea becomes a brief, script, production job, approved export, and scheduled post.
-2. Give each stage a clear input, owner, deliverable, and check, and limit parallel work to the team's capacity.
-3. Track recurring defects and turn confirmed fixes into stage checklists.
+## Workflow
+
+1. Map the existing sequence from idea to publication and note the main queue, owners, and dependencies.
+2. Set an in-progress limit per stage. Make brief, rough cut, locked export, and publishing receipt distinct handoffs.
+3. Review stalled work each cycle. Update the checklist when a repeated defect has a reproducible fix.

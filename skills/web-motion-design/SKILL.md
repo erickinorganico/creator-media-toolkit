@@ -5,6 +5,8 @@ description: "Design motion for creator sites with interaction intent, performan
 
 # Motion for creator websites
 
-1. Write the interaction goal and map triggers, phases, and rollback behavior before adding effects.
-2. Animate transforms and opacity when practical and provide keyboard, reduced-motion, and no-animation states.
-3. Inspect actual devices for layout shifts, dropped frames, and controls hidden by the transition.
+## Workflow
+
+1. Define the interaction goal, start/end states, focus behavior, and reduced-motion alternative before animating.
+2. Use transforms and opacity where practical. Test keyboard navigation during interrupts and prove the fallback with motion disabled.
+3. Measure layout shifts and inspect real devices for frame drops, motion sickness triggers, and hidden controls.

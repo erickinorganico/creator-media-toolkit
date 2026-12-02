@@ -19,3 +19,9 @@ Start from the brief, available footage, delivery format, and review deadline. F
 | A recurring series or publication | [Repeatable production](../content-factory/SKILL.md), [caption copy](../social-caption-copy/SKILL.md), and [publishing](../social-publishing/SKILL.md) |
 
 Browse the [full catalog](../../catalog/SKILLS.md) for more specialized techniques.
+
+## Workflow
+
+1. Inventory source state: idea, script, recorded footage, editable timeline, or final export.
+2. Route a request to the stage with the nearest executable input. Use a specialist guide for format and the delivery checklist at export.
+3. Record the chosen tool and deliverable. When a prerequisite is missing, prepare the smallest input that can unblock the next stage.

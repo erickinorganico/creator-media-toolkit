@@ -5,6 +5,8 @@ description: "Put rank, title, evidence, shot, and narration into a structured e
 
 # Countdown series production
 
-1. Put rank, title, evidence, shot, and narration into a structured episode list.
-2. Build one reusable timeline component with controlled variations for each entry and reserve time for the result.
-3. Check that ranks, spoken words, captions, and edit order agree after revisions.
+## Workflow
+
+1. Create structured entries with rank, evidence, spoken line, visual, and time budget. Decide whether ranks count up or down.
+2. Use one reusable component with editable rank and content fields. Prove the longest entry and the final transition before export.
+3. Compare captions, spoken ranks, title cards, and ordering against the same episode data.

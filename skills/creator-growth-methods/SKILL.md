@@ -5,6 +5,8 @@ description: "Find the audience need behind a high-performing idea using public 
 
 # Creator growth methods
 
-1. Find the audience need behind a high-performing idea using public signals and direct feedback.
-2. Choose a growth mechanism such as searchable utility, recurring series, or distribution partnership and define a measurable hypothesis.
-3. Compare similar posts at the same observation age and record whether to repeat, change, or stop.
+## Workflow
+
+1. Separate audience demand signals such as recurring questions from distribution signals such as impressions.
+2. Choose a single mechanism and define a comparison group, measurement window, and success threshold before publishing.
+3. Record distribution changes and sample size. Treat one outlier as a hypothesis and repeat the test before scaling.

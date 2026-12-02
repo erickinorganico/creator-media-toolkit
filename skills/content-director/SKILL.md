@@ -5,8 +5,10 @@ description: "Turn a creator brief into an executable content assignment. Use fo
 
 # Content direction
 
-1. Read the current creator brief, audience, source material, format, and delivery deadline.
-2. Choose the smallest useful artifact for the job and hand off a brief with success criteria, owner, and dependencies.
-3. Review the delivered material against the brief and record each approved decision with its source.
+## Workflow
+
+1. Turn a creator objective into a one-page brief with audience, promise, evidence, format, runtime, CTA, and review owner.
+2. Assign each deliverable a version and required inputs. Resolve the highest-risk claim or shot before the rest of production starts.
+3. Review against the brief and record which decision is accepted, which is pending, and what must be revised.
 
 Use the [production brief](../../templates/brief.md) and the [delivery checklist](../../workflows/delivery-qa.md) as shared handoff documents.

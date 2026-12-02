@@ -5,6 +5,8 @@ description: "Write one next action and tie it to the viewer's reason for finish
 
 # Creator video outros
 
-1. Write one next action and tie it to the viewer's reason for finishing the video.
-2. Prepare a short portrait or landscape end card with the creator's approved identity and unobstructed controls.
-3. Read the close against the runtime and check that the transition, voice tail, and graphics end cleanly.
+## Workflow
+
+1. Define the single next action and why it belongs after the payoff.
+2. Write a short spoken close and a matching layout for the actual end-screen overlays. Leave a handle for the audio tail.
+3. Review the last five seconds at playback speed. Check that end graphics do not bury the final demonstration.

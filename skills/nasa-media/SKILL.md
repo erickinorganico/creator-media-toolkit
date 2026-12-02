@@ -5,8 +5,10 @@ description: "Search NASA Image and Video Library by mission, place, or phenomen
 
 # NASA media research
 
-1. Search NASA Image and Video Library by mission, place, or phenomenon and open the individual item record.
-2. Verify the original asset, credit, restrictions, and context of any third-party material or identifiable people.
-3. Download the needed derivative and record the source URL, asset identifier, credit, and intended use.
+## Workflow
+
+1. Search by mission and visible action, then open the individual media record rather than assuming rights from the search result.
+2. Check credit, third-party footage, identifiable people, insignia, and whether the proposed use implies endorsement.
+3. Keep the asset ID, source URL, derivative, credit, and verification date beside the edit.
 
 Use the [NASA Image and Video Library](https://images.nasa.gov/) and review the [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) for the intended use.

@@ -1,5 +1,11 @@
 # What If Clocks Stopped?
 
+### Production excerpt
+
+![Four frames of a speculative scene that cuts from a prop to a wider context](production-frames.jpg)
+
+[Watch the seven-second excerpt](production-excerpt.mp4). Start on the held envelope and read both characters' reactions before the cut widens the context. Try the same staging with another ordinary prop that makes a speculative choice visible. The excerpt is silent and cropped to the original picture area.
+
 ![Animated preview of What If Clocks Stopped?](preview.gif)
 
 [Watch or download the short MP4 with sound](example.mp4).

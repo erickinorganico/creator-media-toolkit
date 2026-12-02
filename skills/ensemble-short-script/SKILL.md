@@ -5,6 +5,8 @@ description: "Give each character a clear point of view in the first beat and es
 
 # Ensemble short scripts
 
-1. Give each character a clear point of view in the first beat and establish the practical situation with an image.
-2. Use exchanges where one character's action forces another choice, keeping commentary in a later beat where it supports the story.
-3. Count spoken lines against runtime and mark reaction shots and the final visual payoff.
+## Workflow
+
+1. Identify the immediate situation, contrasting motives, and the character whose choice changes the outcome.
+2. Give each line an objective. Insert a silent reaction or a physical reversal when a line only explains a joke.
+3. Time the dialogue and reaction holds; mark the opening action and the last visual payoff.

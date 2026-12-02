@@ -5,6 +5,8 @@ description: "Design a high-contrast, dark-background data video. Use for verifi
 
 # Dark data-led video design
 
-1. Open with a verified number or contrast and define what viewers should conclude from it.
-2. Use high-contrast graphics with consistent scales, units, and labels and reserve accent color for the focal value.
-3. Validate all numbers and inspect dark details and captions on an actual phone.
+## Workflow
+
+1. Write the claim, unit, baseline, period, and source before choosing a graphic or animation.
+2. Use one emphasis color for the comparison and leave the evidence on screen long enough to inspect.
+3. Review legibility on a small screen and use a checklist to match every number and unit against its source.

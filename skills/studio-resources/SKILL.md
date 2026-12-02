@@ -5,6 +5,8 @@ description: "Choose a renderer, editor, or reusable production resource from th
 
 # Choose studio resources
 
-1. Start from the medium, time budget, local hardware, and requested output.
-2. Consult the pinned catalog for compatible renderers, editing tools, and reusable references.
-3. Validate availability with a small test and record the selected version, rights, and project-specific assumptions.
+## Workflow
+
+1. List needed output, host hardware, time, and dependencies. Start from the existing renderer if it supports the deliverable.
+2. Choose a pinned upstream source for specialist capabilities. Prove output format, font rendering, and media handling with a tiny project.
+3. Record the renderer version, known limitations, and usage rights when transferring the job.

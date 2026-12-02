@@ -5,6 +5,8 @@ description: "Choose one exercise, habit, or audience question and define the ex
 
 # Fitness video production
 
-1. Choose one exercise, habit, or audience question and define the exact takeaway.
-2. Show setup, the movement from a useful camera angle, and a common form mistake using side-by-side footage when useful.
-3. Review the spoken claims and demonstration for accuracy, caption visibility, and continuity before export.
+## Workflow
+
+1. Choose one observable movement and write a viewing goal such as recognizing setup or tracking rhythm.
+2. Use an angle that keeps the relevant joints visible. Demonstrate form and an alternative with consistent framing and cue timing.
+3. Verify claims with appropriate sources and check captions do not cover the form cue. Avoid universal promises.

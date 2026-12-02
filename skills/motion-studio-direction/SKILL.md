@@ -5,6 +5,8 @@ description: "Define the brief as viewer question, tone, duration, delivery form
 
 # Motion studio art direction
 
-1. Define the brief as viewer question, tone, duration, delivery format, and available assets.
-2. Build a small graphic system and select one compositional motion idea per beat.
-3. Compare storyboard, style frames, and a short animatic for clarity and consistency before rendering.
+## Workflow
+
+1. Translate the brief into audience question, desired tone, technical deliverable, and a visual constraint.
+2. Build a style frame and an animatic for two different beats. Link typography and motion choices to the same hierarchy.
+3. Collect review decisions by beat. Verify the most expensive effect before locking the production direction.

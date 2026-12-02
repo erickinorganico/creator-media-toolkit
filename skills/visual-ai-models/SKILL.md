@@ -5,6 +5,8 @@ description: "Define the shot or asset requirements and compare model candidates
 
 # Visual model evaluation
 
-1. Define the shot or asset requirements and compare model candidates on the same cleared input and constraints.
-2. Log versions, prompts, attempts, timing, usage, and observed failures such as drift, flicker, or distorted text.
-3. Select based on the tested output and project constraints and keep an editable fallback where practical.
+## Workflow
+
+1. Define a comparison set with a reproducible prompt, a cleared common input, and a target artifact.
+2. Log each model version, settings, time, and cost. Compare contact sheets for temporal drift, typography, and identity.
+3. Select using the brief and record which cases fail, where review is subjective, and a fallback source.

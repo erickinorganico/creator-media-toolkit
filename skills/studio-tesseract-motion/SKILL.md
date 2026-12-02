@@ -5,9 +5,11 @@ description: "Block position, scale, opacity, and reveal timing with keyframes o
 
 # Tesseract motion design
 
-1. Block position, scale, opacity, and reveal timing with keyframes on separate groups.
-2. Choose easing that matches the beat and isolate any effects that can alter perceived timing.
-3. Test exact cue frames, masks, and readability in a short export.
+## Workflow
+
+1. Place markers for anticipation, impact, and settle; define one property change for each cue.
+2. Separate visual layers so opacity, movement, and masking can be reviewed independently. Use easing suited to each action.
+3. Inspect the cue frame and its neighbors at actual delivery cadence. Save intended easing and layer IDs with the project.
 
 
 Consult the pinned [upstream tesseract-motion skill](../../vendor/tesseract/skills/tesseract-motion/SKILL.md) for version-specific commands and examples.

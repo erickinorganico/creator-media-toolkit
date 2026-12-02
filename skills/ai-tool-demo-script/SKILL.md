@@ -5,6 +5,8 @@ description: "Write a hands-on AI tool demo around one verified action and a vis
 
 # AI tool demo scripts
 
-1. Choose one real task and run it yourself before writing any claim.
-2. Open on the result, show the key action at readable scale, then answer a realistic objection.
-3. End with a repeatable next step and deliver the script, screen capture list, and verification notes.
+## Workflow
+
+1. Capture a clean run and record the input, action, output, and time needed. Mark each factual claim as demonstrated or sourced.
+2. Draft the opening around a visible result. Break the explanation into input, one decisive interaction, and a practical limit.
+3. Verify all UI labels against the capture. Redact sample data at source and deliver a timed capture list with the voice script.

@@ -5,6 +5,12 @@ description: "Write a timed short-form script with one editorial angle, verifiab
 
 # Short-form editorial scripts
 
-1. Choose one angle and one piece of verifiable evidence the audience can understand quickly.
-2. Draft spoken lines and picture beats in parallel, emphasizing the initial visual change and the final proof.
-3. Return a timed script with hook alternatives and sources for factual claims.
+## Workflow
+
+1. Choose one audience problem and find a verifiable demonstration or one clearly sourced claim.
+2. Write an audible opening, one visual turn, and one payoff. Time a read and plan where a cut can replace an explanation.
+3. Deliver lines, shot timings, and source notes. Test that the opening and payoff read without sound.
+
+### A compact beat sheet
+
+Use an opening image that states the problem, a single piece of proof or a process step in the middle, and a visible payoff at the end. When the proof cannot be shown in the allotted time, narrow the claim and revise spoken copy before cutting.

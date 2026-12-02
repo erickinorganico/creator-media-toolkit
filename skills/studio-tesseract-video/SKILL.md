@@ -5,9 +5,11 @@ description: "Export a Tesseract timeline and verify render settings, streams, s
 
 # Tesseract video export
 
-1. Inspect the installed CLI and approved project settings before selecting a rendering backend.
-2. Run a short test at the intended size and frame rate, then export the complete timeline with the same settings.
-3. Verify streams, audio sync, dropped frames, and reproducibility.
+## Workflow
+
+1. Check the installed CLI has the required video backend, encoder, codec, subtitle behavior, and color support.
+2. Export a short range including the hardest transition with the final resolution, cadence, and audio layout.
+3. Probe the result, check actual end frames and sync, then save the full export command and source revision.
 
 
 Consult the pinned [upstream tesseract-video skill](../../vendor/tesseract/skills/tesseract-video/SKILL.md) for version-specific commands and examples.

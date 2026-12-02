@@ -5,6 +5,8 @@ description: "Choose the garment detail each shot should reveal and plan a mix o
 
 # Apparel video production
 
-1. Choose the garment detail each shot should reveal and plan a mix of silhouette, texture, and movement.
-2. Match the approved garment color and logo placement throughout the cut and check close shots for fabric or branding distortions.
-3. Review hero frames and motion previews before rendering deliverables for each aspect ratio.
+## Workflow
+
+1. Build a shot matrix covering silhouette, fabric, movement, fit, and one detail the customer can verify.
+2. Lock garment variant and lighting before shooting. Place camera and reference swatch together to check color shift across shots.
+3. Review logo placement, fabric texture, and supported claims at phone size. Save approved crops and a versioned asset list.

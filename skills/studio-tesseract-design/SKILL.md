@@ -5,9 +5,11 @@ description: "Define style tokens and reusable composition elements before build
 
 # Tesseract design systems
 
-1. Define style tokens and reusable composition elements before building the timeline.
-2. Prepare text, color, layout, and mask groups as editable elements in the current version.
-3. Check the treatment with long copy, small text, and actual export dimensions.
+## Workflow
+
+1. Build tokens for type, color, spacing, aspect ratio, and text safe areas from the approved brief.
+2. Define reusable editable groups for titles, proof cards, and captions, then test each with the longest approved copy.
+3. Review legibility after rendering. Package assets and fonts with their rights and source paths relative to the job.
 
 
 Consult the pinned [upstream tesseract-design skill](../../vendor/tesseract/skills/tesseract-design/SKILL.md) for version-specific commands and examples.

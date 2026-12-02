@@ -5,8 +5,10 @@ description: "Turn an editorial argument, essay, or documentary brief into a vid
 
 # Editorial video studio
 
-1. Find the current script, brief, edit, and approved visual direction before starting a new version.
-2. Convert an original editorial argument into a shot plan, combine cleared media with graphics, and align images to the spoken turns.
-3. Review each segment for source fidelity, legibility, audio, and a clear visual payoff.
+## Workflow
+
+1. Pair each script claim with footage, data, quoted material, or a clearly labelled illustration.
+2. Build a dialogue spine, then place visible evidence at the line it supports. Use one design system for captions, maps, and documents.
+3. Keep rights and source notes with each asset. Deliver excerpt, caption source, credits, and a final review by timecode.
 
 Use [editorial thumbnails](../editorial-video-thumbnails/SKILL.md) in parallel with picture edit once the opening and payoff are stable.

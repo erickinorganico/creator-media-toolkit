@@ -5,6 +5,8 @@ description: "Lead with the useful outcome or question and write a compact capti
 
 # Social caption copy
 
-1. Lead with the useful outcome or question and write a compact caption that matches the actual video.
-2. Choose a platform-appropriate action and include supporting links, disclosures, or credits where needed.
-3. Check names, figures, line breaks, and any promised resource in the publish preview.
+## Workflow
+
+1. Write the first line for someone who has seen only the thumbnail. Include the benefit they will actually get.
+2. Use one action and match links, handles, tags, and disclosure to the destination. Confirm any named resource exists.
+3. Preview truncation, line breaks, and readability. Check the call to action against the account and piece.

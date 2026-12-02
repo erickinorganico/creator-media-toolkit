@@ -5,7 +5,9 @@ description: "Edit footage in a versioned Tesseract timeline with named picture 
 
 # studio tesseract editor
 
-1. Read the pinned [Tesseract editor skill](../../vendor/tesseract/skills/tesseract-editor/SKILL.md). Confirm the project version, media paths, output frame rate, and supported ingest before changing the live timeline.
-2. Copy or save a new version of the current edit. Build a dialogue spine and reference markers first. For each splice keep source in/out, timeline start, handles, and the purpose of the incoming shot.
-3. Layer cutaways and graphics above dialogue. Make sound bridges on independent audio lanes. Verify the first and last frame of inserts so short clips do not overrun their source.
+## Workflow
+
+1. Record the timeline's frame rate, handles, lane names, and asset IDs before importing new footage.
+2. Build a dialogue or action spine, then place overlays and sound bridges. Compare start/end frames against the source.
+3. Export a representative transition and test it at delivery cadence before producing the full timeline.
 4. Render the opening and the most complex join. Compare media, captions, and audio at exact frame boundaries. Export the full sequence only after the preview behaves as expected. Record the version and export settings.

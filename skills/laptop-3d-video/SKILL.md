@@ -5,6 +5,8 @@ description: "Block a device with a screen plane and decide what the physical mo
 
 # Laptop product videos
 
-1. Block a device with a screen plane and decide what the physical motion and interface each communicate.
-2. Use tracked screen inserts or native 3D textures and keep overlay elements on planes with clear depth order.
-3. Test reflections, small interface text, and screen alignment under the most extreme camera move.
+## Workflow
+
+1. Choose which action belongs to the device and which belongs to the interface. Define camera angles and UI safe areas before building.
+2. Attach the display texture or tracked overlay to the screen plane. Check skew and perspective on the most extreme move.
+3. Preview reflections and UI edges under motion. Export the device pass, screen capture, and composite settings for swaps.

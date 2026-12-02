@@ -5,8 +5,14 @@ description: "Coordinate a multi-stage video project across writing, assets, edi
 
 # Video production orchestration
 
-1. Split the video job into defined work packages with owners, inputs, versions, deliverables, and acceptance checks.
-2. Track dependencies and give reviewers the evidence needed to accept each package.
-3. Consolidate the approved versions, verify the final export, and reconcile external action receipts in the same job record.
+## Workflow
+
+1. Break the work into packages with an owner, required source version, artifact, handoff checkpoint, and pass criteria.
+2. Track dependency changes explicitly and keep task IDs linked to the same production. Request new work only for affected outputs.
+3. Compare the approved sources, credits, video, captions, and audio against the final brief and capture delivery evidence.
 
 Use one row per work package with the owner, required input version, expected output, review evidence, and status. If a dependency changes, identify which downstream outputs need review before replacing any approved file.
+
+### Revision scope
+
+Replacing a caption file may only require caption validation and a fresh delivery receipt. Replacing dialogue may also invalidate timing markers, cutaways, captions, sound cues, and the exported master. List downstream dependencies before reusing a previous review.

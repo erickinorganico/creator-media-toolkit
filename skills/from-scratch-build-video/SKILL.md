@@ -5,6 +5,8 @@ description: "Choose a real build with an outcome and record the initial state, 
 
 # From-scratch build videos
 
-1. Choose a real build with an outcome and record the initial state, obstacles, experiments, and final proof.
-2. Structure the script problem by problem so each solution changes what the viewer can see.
-3. Recreate missing shots from verified project state, and deliver the final demonstration and any viewer resources.
+## Workflow
+
+1. Capture a repeatable starting state and one clear image of the finished result.
+2. Record a failure, the diagnostic action, and the fix for each genuine obstacle. Preserve commands and outputs for steps viewers can repeat.
+3. Cut detours that do not change the result. Include the actual result and current prerequisites in the final handoff.

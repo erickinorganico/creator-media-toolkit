@@ -2,7 +2,14 @@
 
 Each example is a complete short starter with four story beats, an editable script, generated picture and sound, and caption delivery. The brickfilm generates a native Blender scene. The three vertical examples use Pillow for frame generation. All four use original geometric assets and synthesized cue sounds. The default exports have on-screen English text, a caption file, and a cue track. Supply a timed voice recording if you want spoken narration.
 
-The [brickfilm](brickfilm/README.md#production-excerpt) and [educational cartoon](educational-cartoon/README.md#production-excerpt) also include excerpts from existing productions so you can compare the starter technique with a finished edit.
+Each route includes a short production excerpt alongside the runnable starter. Use the notes to compare an editing choice in an existing cut with the editable version of the technique.
+
+| Production excerpt | Technique to study |
+| --- | --- |
+| [Visual essay](vertical-essay/README.md#production-excerpt) | Hold a steady text anchor across changes in imagery |
+| [Brickfilm](brickfilm/README.md#production-excerpt) | Change shot scale when the assembled figure takes focus |
+| [What-if story](what-if/README.md#production-excerpt) | Give a speculative choice a visible prop and readable reactions |
+| [Educational cartoon](educational-cartoon/README.md#production-excerpt) | Switch from character reaction to a diagram that answers the question |
 
 | Example | Animated preview | Full video |
 | --- | --- | --- |

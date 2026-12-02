@@ -5,6 +5,8 @@ description: "Plan a reveal from folder surface to selected evidence and a legib
 
 # Archive dossier intros
 
-1. Plan a reveal from folder surface to selected evidence and a legible topic line.
-2. Build paper, stamps, tabs, shadows, and camera movement as separately timed elements with fictional or cleared labels.
-3. Inspect the first and last frames for orientation, exposure, and readable text.
+## Workflow
+
+1. Identify the question the dossier opens and write two legible fictional labels for the visible documents.
+2. Stage folder, document, and evidence detail on separate layers. Open the folder first, then reveal the selected information on its sound cue.
+3. Scrub the reveal with captions enabled. Check that visual treatment cannot be mistaken for an actual confidential record.

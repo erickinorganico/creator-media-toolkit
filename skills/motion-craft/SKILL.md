@@ -5,6 +5,8 @@ description: "Select a motion technique by the purpose of the beat. Use to compa
 
 # Select motion techniques
 
-1. Identify the intent of the beat and shortlist techniques by legibility, asset needs, and render cost.
-2. Prototype the hardest cut or effect in isolation before giving it a place in the sequence.
-3. Log timing, input assets, and the source of the technique so collaborators can reproduce it.
+## Workflow
+
+1. Name the beat's job and shortlist a straight cut, a compositional change, and a time-based effect.
+2. Compare their readability, source needs, and render cost using a small prototype with real timing.
+3. Write down the chosen technique, cue frame, and why it clarifies the subject.

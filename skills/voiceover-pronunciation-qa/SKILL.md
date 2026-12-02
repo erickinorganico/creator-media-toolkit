@@ -5,6 +5,8 @@ description: "Review narration pronunciation, timing, and clean edits. Use for n
 
 # Voiceover pronunciation QA
 
-1. Mark proper names, acronyms, numerals, and borrowed words in a separate pronunciation sheet.
-2. Listen to the isolated voice track and log problematic words with their timestamps before locking captions and animation.
-3. Repair only the affected segment where cadence and tone can be matched, then recheck the splice and sync.
+## Workflow
+
+1. Listen to dialogue in isolation with a pronunciation sheet, then compare against the final edit.
+2. Log errors by line ID and time. Replace only affected takes while matching level, cadence, and room tone.
+3. Check sync, caption text, and clipped syllables after substitution. Record which names or phrases need human confirmation.

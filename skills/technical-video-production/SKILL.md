@@ -5,6 +5,8 @@ description: "Produce a technical tutorial or demo around a reproducible result.
 
 # Technical video production
 
-1. Gather a reproducible demo, verified claims, source links, and a clear audience outcome.
-2. Sequence scripting, screen capture, graphics, narration, and technical review with a defined output for each.
-3. Deliver an export, reproducibility notes, and a list of claims shown by the actual demo.
+## Workflow
+
+1. Create a verified starting state and repeat the entire demo before recording. Capture inputs, outputs, and failure modes.
+2. Build the voice and camera plan around accurate UI labels and proof shots. Keep zooms and highlights anchored to the actual interface.
+3. Run a technical review on a clean environment if possible. Publish commands, expected output, and limitations with the final cut.
